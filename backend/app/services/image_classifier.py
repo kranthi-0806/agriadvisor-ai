@@ -17,7 +17,7 @@ CLASS_NAMES_PATH = PROJECT_ROOT / "trained_model" / "class_names.json"
 class RiceDiseaseClassifier:
 
     def __init__(self):
-
+        import tensorflow as tf
         print("Loading Rice Disease Classification Model...")
 
         # Load trained model only once

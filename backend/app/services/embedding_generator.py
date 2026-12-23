@@ -1,5 +1,5 @@
 
-from sentence_transformers import SentenceTransformer
+
 
 
 class EmbeddingGenerator:
@@ -8,6 +8,7 @@ class EmbeddingGenerator:
         self,
         model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
     ):
+        from sentence_transformers import SentenceTransformer
         self.model = SentenceTransformer(model_name)
 
     def generate_embeddings(self, texts: list[str]):
