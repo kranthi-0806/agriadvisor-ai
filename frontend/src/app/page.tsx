@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://agriadvisor-backend-dufx.onrender.com";
 
 type Message = {
   role: "user" | "assistant";
