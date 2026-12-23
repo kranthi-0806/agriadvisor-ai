@@ -1,0 +1,48 @@
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Local vector database
+vector_db/
+
+# Environment files in subdirectories
+**/.env
+**/.env.*
+!**/.env.example
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# Build and test outputs
+dist/
+build/
+coverage/
+*.log
+# Python cache directories
+**/__pycache__/
+
+# Test images
+test_images/
+
+# Old generated embedding files
+*.npy
+
+# Local debug and inspection scripts
+scripts/debug_retrieval.py
+scripts/inspect_chunk_sizes.py
+scripts/inspect_disease_chunks.py
+scripts/test_chroma.py
+# Generated source chunk text files
+blb_source_chunks.txt
+brown_spot_source_chunks.txt
+# Old ChromaDB backup files
+backend/app/services/chroma_store.py
+scripts/ingest_processed_chunks.py

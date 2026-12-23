@@ -1,0 +1,737 @@
+[
+    {
+        "section": "Introduction",
+        "text": "RICE BACTERIAL LEAF BLIGHT Verified Knowledge Base Causal organism: Xanthomonas oryzae pv. oryzae (Xoo) Crop: Rice (Oryza sativa L.) Purpose. A structured technical reference for understanding, identifying, diagnosing, and managing rice bacterial leaf blight. The document uses numbered sections, explanatory paragraphs, comparison tables, and evidence notes. It is not a substitute for local diagnosis or current product labels. Evidence note: established disease descriptions are distinguished from study-specific findings, historical advisories, and unresolved evidence gaps. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 2 Document Use and Evidence Conventions This knowledge base is intended for education, research organization, and extension support. It does not replace a plant-pathology diagnosis or current pesticide labels. “Established description” means a broadly recognized disease feature; “study-specific finding” means a result limited to the stated experiment; “historical guidance” is dated and should not be assumed current; “evidence gap” means the available evidence does not support a stronger conclusion. Diagnostic caution: Symptoms and bacterial streaming are presumptive clues only. They do not by themselves confirm Xoo identity, distinguish all related pathovars, or prove causation. Use a validated laboratory workflow with appropriate controls when confirmation matters.",
+        "page_numbers": [
+            1,
+            2
+        ],
+        "word_count": 193,
+        "chunk_id": 1,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "1.1 Disease identity and causal organism",
+        "text": "Bacterial leaf blight (BLB) is an important bacterial disease of rice caused primarily by Xanthomonas oryzae pv. oryzae (Xoo). Typical lesions begin near leaf tips or margins and may extend down the blade as water-soaked, pale-green, yellowish, or straw-coloured areas. Severe disease can reduce functional leaf area and, under conducive conditions on susceptible cultivars, contribute to yield loss. BLB must be distinguished from bacterial leaf streak (BLS), associated with X. oryzae pv. oryzicola (Xoc). These related pathovars may produce overlapping symptoms, especially when lesions age or merge. Identifying a bacterium as Xanthomonas is not sufficient by itself to establish that it is Xoo.",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 103,
+        "chunk_id": 2,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "1.2 Host and affected plant parts",
+        "text": "Rice (Oryza sativa L.) is the principal host discussed. Leaves are the characteristic field symptom site. Severe early infection may cause systemic seedling wilt known as kresek. Other plant-part abnormalities should be interpreted carefully; a heading in the schema does not mean that a distinct, reliable BLB symptom exists for every organ.",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 52,
+        "chunk_id": 3,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "1.3 Terminology",
+        "text": "BLB: bacterial leaf blight. Xoo: X. oryzae pv. oryzae. BLS: bacterial leaf streak, associated with Xoc. Kresek: severe wilt/blighting in young rice plants associated with systemic BLB. Pathovar: a bacterial classification below species level based on host/pathogenic specialization.",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 38,
+        "chunk_id": 4,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "1.4 Importance of correct identification",
+        "text": "Correct identification informs monitoring and management. Field diagnosis is useful for triage, while laboratory confirmation may be required for research, surveillance, resistance screening, or high-consequence recommendations. Misidentification can lead to ineffective sprays, unnecessary costs, or inaccurate disease records.",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 38,
+        "chunk_id": 5,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "2.1 Distribution and production significance",
+        "text": "BLB is reported in rice-growing regions of Asia and other rice-producing areas. Its impact varies with cultivar, pathogen population, crop stage, weather, crop nutrition, and water management. A single loss figure should not be treated as expected loss in every field. Reported losses from a particular experiment or outbreak describe that setting, not a universal forecast.",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 56,
+        "chunk_id": 6,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "2.2 Yield and quality effects",
+        "text": "Disease can reduce green leaf area and disrupt plant function. Yield effects depend on infection timing, canopy damage, severity, cultivar response, and grain-filling conditions. Severe early systemic disease may kill or stunt plants; later leaf blight may reduce grain filling. Loss cannot be reliably inferred from lesion appearance alone. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 3",
+        "page_numbers": [
+            2,
+            3
+        ],
+        "word_count": 64,
+        "chunk_id": 7,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "2.3 Evidence from studies",
+        "text": "Ansari and colleagues (2020) reported yield effects in a Bangladesh study involving artificial inoculation of a susceptible cultivar during the Aus season. This supports the potential for material loss under high disease pressure, but should not be generalized to Indian commercial fields without comparable cultivar and environment. Mishra and colleagues (2013) examined 1,024 Xoo isolates from 20 Indian states; this is a historical diversity baseline, not a current pathotype map.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 70,
+        "chunk_id": 8,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "2.4 Why losses vary",
+        "text": "Cultivar resistance, Xoo population, environment, crop stage, and management interact. Report yield estimates with location, season, cultivar, inoculation method, disease measure, and comparison treatment whenever the source provides those details.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 30,
+        "chunk_id": 9,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.1 Seedling symptoms",
+        "text": "Young plants may develop water-soaked or pale lesions near leaf tips and margins that expand along the blade. Severe infection can lead to drying, wilting, and systemic collapse. Kresek describes severe wilt in young plants. It is not uniquely diagnostic: insect injury, root problems, water stress, and other disorders can resemble it.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 52,
+        "chunk_id": 10,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.2 Root symptoms",
+        "text": "A distinct root symptom pattern is not a reliable primary field criterion in the standard BLB descriptions used here. Root discoloration or decay should prompt assessment for other causes rather than automatic attribution to BLB.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 35,
+        "chunk_id": 11,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.3 Leaf symptoms",
+        "text": "The characteristic symptom is a water-soaked lesion, often beginning at the tip or margin. Lesions may become yellowish, pale green, or straw-coloured and extend lengthwise, often with wavy or irregular margins. Lesions can merge and the leaf may dry. Appearance varies with cultivar, plant age, weather, and lesion stage.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 49,
+        "chunk_id": 12,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.4 Sheath symptoms",
+        "text": "Leaf-sheath involvement is not the defining field feature used to recognize typical BLB. If sheath lesions dominate, assess other rice diseases and abiotic or insect-related injury. This subsection is retained for schema completeness, not to imply a unique diagnostic sheath symptom.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 41,
+        "chunk_id": 13,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.5 Stem symptoms",
+        "text": "A distinct stem-lesion pattern is not a primary diagnostic feature in standard BLB field descriptions. Stem damage, hollowing, or dead central shoots should be assessed for insect injury and other causes. Systemic bacterial disease can cause wilt, but not every stem abnormality is evidence of BLB.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 46,
+        "chunk_id": 14,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.6 Node symptoms",
+        "text": "A specific node symptom cannot reliably diagnose BLB from the available sources. Record node damage descriptively and investigate it with the full plant and field presentation.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 26,
+        "chunk_id": 15,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.7 Panicle symptoms",
+        "text": "Panicle or grain effects are not the defining symptom for typical BLB. Poor grain filling or panicle discoloration may relate to crop stage, weather, nutrition, other diseases, or insect injury. Do not label a panicle disorder as BLB solely because leaf blight is nearby.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 44,
+        "chunk_id": 16,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.8 Flower symptoms",
+        "text": "No distinct, consistently diagnostic flower symptom is established in the sources used here. Record abnormal flowers or spikelets and consider alternative causes. This subsection is retained to preserve the complete schema.",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 31,
+        "chunk_id": 17,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.9 Grain and seed symptoms",
+        "text": "Visible grain symptoms are not a reliable stand-alone criterion for BLB. Seed infestation, survival on seed, and successful seed-to-plant transmission are separate claims. Mondal et al. (2019) reported seed-to-plant-to-seed carryover in a pot-scale experiment with cultivar BR11 in Bangladesh. This supports biological possibility under those conditions, not commercial importance in every seed system. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 4",
+        "page_numbers": [
+            3,
+            4
+        ],
+        "word_count": 68,
+        "chunk_id": 18,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3.10 Symptom progression",
+        "text": "Progression may begin with water-soaked lesions at leaf tips or margins, followed by lengthwise expansion, yellowing or straw-coloured blighting, and coalescence. Severe infection in young plants may cause wilt. Not all plants follow the same course, and lesion shape alone cannot establish pathovar. Observation Interpretation Limitation Water-soaked lesion at tip/margin Consistent with typical BLB Not uniquely diagnostic Long yellowish or straw-coloured lesion May be an expanding or older lesion Other disorders can resemble it Young-plant wilt / kresek-like appearance Severe systemic BLB is one possibility Stem-borer injury and other causes must be considered Narrow translucent interveinal streaks Raises suspicion of BLS Late-stage symptoms can overlap",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 105,
+        "chunk_id": 19,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4.1 Survival and primary inoculum",
+        "text": "Xoo can persist between crops in infected rice material and other reservoirs associated with rice production. The importance of residues, volunteer rice, seed, and other sources depends on local conditions. Seed-associated survival is a research topic, but it must not be assumed to be the dominant source in every region.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 50,
+        "chunk_id": 20,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4.2 Infection and symptom development",
+        "text": "The bacterium can enter through natural openings or wounds and multiply in susceptible tissues. Infection and lesion expansion depend on host resistance, plant age, bacterial population, and environment. Multiplication and movement within the plant contribute to water-soaked and later blighted tissue; severe systemic disease in young plants can cause wilt.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 50,
+        "chunk_id": 21,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4.3 Reproduction and secondary spread",
+        "text": "Bacteria associated with infected tissue can disperse by rain splash, wind-driven rain, water movement, and operations that move contaminated plant material. These processes can connect infected plants to new infection sites. Their relative importance varies by weather, field layout, water management, and crop operations.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 44,
+        "chunk_id": 22,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4.4 End-of-season cycle",
+        "text": "Infected plant material and other local reservoirs may contribute to carryover. Sanitation, management of volunteer rice, appropriate residue handling, trusted planting material, and avoiding unnecessary movement of contaminated material can reduce opportunities for carryover and spread. These practices should be combined with resistance and monitoring.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 45,
+        "chunk_id": 23,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4.5 Disease-cycle summary",
+        "text": "A simplified cycle is: survival in relevant reservoirs → primary inoculum reaches susceptible rice → entry and multiplication → lesions or systemic wilt → bacterial dispersal → secondary infection → persistence in remaining infected material. This model does not imply that every reservoir or pathway is equally important in every region.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 51,
+        "chunk_id": 24,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "5.1 Weather and moisture",
+        "text": "Warm, humid conditions and rainfall are commonly associated with BLB development and spread. Rain wets leaf surfaces and can disperse bacteria; wind-driven rain may move inoculum across the canopy. Do not treat one temperature or relative-humidity range as a universal outbreak threshold unless the supporting source establishes that context.",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 49,
+        "chunk_id": 25,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "5.2 Host susceptibility and crop stage",
+        "text": "Susceptible cultivars and young plants can experience severe disease. Response depends partly on resistance genes and the Xoo population present. A cultivar described as resistant in an institutional profile may not resist every pathogen population equally. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 5",
+        "page_numbers": [
+            4,
+            5
+        ],
+        "word_count": 51,
+        "chunk_id": 26,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "5.3 Nitrogen and crop management",
+        "text": "Excessive nitrogen can increase disease severity under conducive conditions. Balanced nutrients, avoidance of unnecessary late nitrogen, appropriate spacing, and suitable water management form part of risk reduction. Optimal fertilizer management remains location-specific.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 32,
+        "chunk_id": 27,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "5.4 Field-level interpretation",
+        "text": "Weather, cultivar, nitrogen, plant injury, and inoculum interact. One risk factor does not guarantee an outbreak, and disease can occur without every commonly cited condition. Use monitoring and local extension guidance.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 31,
+        "chunk_id": 28,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6.1 Rain splash and wind-driven rain",
+        "text": "Water movement is an important practical route for dispersal from infected tissue to other leaves or plants. Rain splash and wind-driven rain can move droplets and increase exposure across the canopy.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 31,
+        "chunk_id": 29,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6.2 Irrigation and field water",
+        "text": "Water movement may contribute where bacteria or infected material enter shared water pathways. Its importance is site-dependent and should not be assumed to be dominant without field evidence. Avoid moving infected plant material between fields and follow local water-management advice.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 40,
+        "chunk_id": 30,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6.3 Crop operations and plant injury",
+        "text": "Operations that contact wet infected plants or move contaminated material can contribute to dispersal. Wounds can provide infection courts. Reduce unnecessary movement from affected fields into clean fields, particularly when foliage is wet, and clean equipment where recommended.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 38,
+        "chunk_id": 31,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6.4 Seed and planting material",
+        "text": "Seed survival and seed transmission are distinct. Controlled or pot-scale evidence does not establish seed as the principal source in all commercial systems. Use trusted seed sources and local seed-health guidance; do not infer that every seed lot from an affected area is infected.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 44,
+        "chunk_id": 32,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6.5 Human movement and plant debris",
+        "text": "Movement of infected seedlings, plant debris, or contaminated material may move inoculum between production areas. The risk depends on bacterial viability and whether material reaches susceptible plants. Sanitation and responsible movement of plant material are sensible integrated measures.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 38,
+        "chunk_id": 33,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.1 Field diagnosis",
+        "text": "A presumptive diagnosis is supported by water-soaked lesions beginning near leaf tips or margins and extending along the blade, particularly under warm, wet conditions. Inspect several plants, record cultivar, crop stage, field distribution, weather, nitrogen use, and possible insect injury. Field appearance is useful for triage but is not laboratory confirmation.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 51,
+        "chunk_id": 34,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.1.1 Bacterial streaming or ooze",
+        "text": "Streaming from freshly cut symptomatic tissue may indicate bacteria, but it is not specific enough to establish Xoo, distinguish Xoo from Xoc in all cases, or prove that the observed organism caused the symptoms. Use validated sampling and diagnostic protocols where confirmation matters.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 43,
+        "chunk_id": 35,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.1.2 Kresek and stem-borer differential",
+        "text": "Wilted seedlings or dead central shoots can be confused with stem-borer injury. Inspect for feeding signs, dead hearts, frass, stem damage, root problems, and the characteristic leaf-margin lesion pattern. No single field sign is conclusive when evidence is mixed. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 6",
+        "page_numbers": [
+            5,
+            6
+        ],
+        "word_count": 54,
+        "chunk_id": 36,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.2 Microscopic identification",
+        "text": "Microscopy may help describe bacterial cells or streaming, but morphology alone generally cannot establish pathovar-level identity. Related bacteria can look similar under routine microscopy. Treat microscopy as supportive, not a replacement for validated diagnostic tests.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 35,
+        "chunk_id": 37,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.3 Laboratory diagnosis",
+        "text": "A laboratory workflow may include isolation from symptomatic tissue, culture-based characterization, and molecular assays validated for the question. Controls, sample quality, assay specificity, and contamination control matter. Use an Xoo- or pathovar-specific validated assay when the objective is to distinguish Xoo from related bacteria.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 44,
+        "chunk_id": 38,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.3.1 PCR and molecular-test limitations",
+        "text": "A generic bacterial marker or 16S rDNA sequence alone may not resolve Xoo from closely related pathovars. Interpret amplification according to the validated target, controls, and assay specificity. A positive result is only as informative as the method.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 38,
+        "chunk_id": 39,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.3.2 Sampling and interpretation",
+        "text": "Collect representative symptomatic tissue with clean tools; label cultivar, location, crop stage, date, and symptom description; and avoid cross-contamination. Use a qualified plant diagnostic laboratory when a formal diagnosis is needed, and record the method and limitations.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 37,
+        "chunk_id": 40,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.4 Differential diagnosis table",
+        "text": "Condition Typical clues Distinction / caution BLB (Xoo) Water-soaked lesions often starting at tips/margins and extending lengthwise Suggestive pattern, not conclusive Bacterial leaf streak (Xoc) Narrow translucent streaks, often between veins Symptoms overlap; pathovar testing may be needed Rice blast Spindle-shaped lesions with pale centres and darker margins may occur Shape helps but atypical/mixed cases occur Brown spot Discrete brown oval lesions of variable size Usually more discrete necrotic spots Stem-borer injury Dead heart, central shoot dries or pulls out; feeding signs may occur Can resemble kresek; inspect stems Abiotic stress Patterns may align with fertilizer, spray, water, or soil zones Exposure history and distribution help",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 106,
+        "chunk_id": 41,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.5 Diagnostic limitations",
+        "text": "Symptoms vary with disease stage, cultivar, and environment. Streaming is not pathovar-specific. Generic 16S rDNA PCR may not resolve Xoo from Xoc. Detection of bacterial DNA does not automatically prove that the detected organism caused the field symptoms. Use validated methods and multiple lines of evidence when confidence matters.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 49,
+        "chunk_id": 42,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8. Management",
+        "text": "BLB management is most reliable when compatible measures are combined: resistant cultivars, balanced nitrogen, field monitoring, sanitation, suitable water management, and locally validated interventions. No single measure guarantees control; chemical treatment should not substitute for diagnosis or an integrated plan.",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 40,
+        "chunk_id": 43,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.1 Prevention",
+        "text": "Choose a cultivar with documented BLB resistance suitable for local agro-ecology, grain quality, maturity, and seed availability. Use trusted seed, avoid moving infected seedlings or debris between fields, scout regularly, and seek diagnosis for unusual or rapidly progressive symptoms. Resistance reduces risk but is not a guarantee because pathogen populations can change. Institutional examples include Pusa Basmati 1718 for Basmati growing regions and DRR Dhan 53 with multiple reported resistance genes. Confirm current release recommendations, seed availability, and local response with the state or district agricultural authority. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 7",
+        "page_numbers": [
+            6,
+            7
+        ],
+        "word_count": 102,
+        "chunk_id": 44,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.2 Cultural Management",
+        "text": "Use balanced fertilizer and avoid excessive nitrogen, especially when disease risk is high. Manage water according to local agronomic advice and avoid unnecessary movement of potentially contaminated material between fields. Monitor field margins and wet areas, record progression, and manage volunteer rice and infected residues where locally appropriate. Cultural practices reduce risk but do not eradicate established infection.",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 58,
+        "chunk_id": 45,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.3 Seed Treatment",
+        "text": "Base seed treatment on validated local guidance and the intended target. Treatment against seed-borne fungi does not automatically control Xoo. Seed infestation does not prove seed treatment is necessary or effective in every setting. Use only products registered for the crop and purpose, follow labels, and seek seed-health testing if seed transmission is suspected.",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 54,
+        "chunk_id": 46,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.4 Chemical Management",
+        "text": "Chemical recommendations vary by place, date, formulation, and regulatory context. Antibiotic-based products and copper compounds appear in some historical or regional advisories, but current legal status, formulation, dose, pre-harvest interval, PPE, and efficacy must be verified locally. A published advisory alone does not establish current registration or universal suitability. Not a spray prescription. The table records source-specific guidance and limitations. Check current product labels and local authority advice before any application. Do not guess a dose where sources conflict. Source / date What is reported Interpretation / limitations TNAU, Sept. 2023, Thanjavur forecast Copper hydroxide 77 WP at 1.25 kg/ha OR a streptomycin sulphate + tetracycline combination at 100 g plus copper oxychloride at 1.25 kg/ha; repeat after 15 days is mentioned if needed. Dated regional advisory. Current registration, formulation, PHI, PPE, and applicability outside that context were not independently established here. ICAR-NRRI advisory, Oct. 2026 (available notes) Conflicting quantity statements for Plantomycin and copper oxychloride occur in different sections. Plantomycin composition and intended rate could not be safely resolved. Do not guess; confirm with the issuing institution and current label. ICAR-CRRI Naveen package (2008; hosted 2018) / legacy TNAU material Historical package or expert-system material discusses chemical options. Historical material does not prove current legal status or effectiveness. General current-use requirement Use products only according to current registration and label for crop, target, rate, PHI, PPE, and restrictions. These details were not fully established for every source-specific recommendation listed.",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 240,
+        "chunk_id": 47,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.4.1 Responsible use",
+        "text": "Do not increase rates, combine products, or repeat applications beyond the label. Do not assume an antibiotic mixture is permitted because an old advisory mentions it. Follow label rules for storage, disposal, re-entry, and pre-harvest intervals, and seek qualified local advice.",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 41,
+        "chunk_id": 48,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.5 Biological Management",
+        "text": "Research has evaluated organisms such as Pseudomonas fluorescens and Trichoderma in disease-management programs. Results depend on strain, formulation, application method, timing, cultivar, weather, and trial design. Use a biological product only when suitable for the crop and disease and when product identity and quality are reliable. Behera, Behera, and Nayak (2024) reported a western Odisha field experiment over Kharif 2021–22 and 2022–23 using susceptible Swarna and a composite schedule including biological components and other inputs. The outcome belongs to that full schedule and setting; it cannot be attributed independently to each component or assumed to work everywhere.",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 97,
+        "chunk_id": 49,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.6 Organic/Natural Management",
+        "text": "Organic or natural measures may include sanitation, balanced nutrition, suitable resistant cultivars, and locally validated biological inputs. Cow-dung solutions and other farm-made preparations have appeared in experimental combinations, but these reports do not establish standardized composition or reliable stand-alone efficacy. Do not describe a home-made preparation as a proven cure without reproducible evidence. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 8",
+        "page_numbers": [
+            7,
+            8
+        ],
+        "word_count": 68,
+        "chunk_id": 50,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.7 Integrated Disease Management",
+        "text": "Start with locally suitable resistance and trusted seed. Combine scouting, balanced nitrogen, suitable water and field management, sanitation, and reduced movement of infected material. If intervention is warranted, choose a locally recommended and legally permitted option, and evaluate it against its stated purpose. Record cultivar, crop stage, symptoms, weather, actions, and outcomes.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 52,
+        "chunk_id": 51,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.7.1 Example decision sequence",
+        "text": "1. Record symptoms and field pattern. 2. Compare BLB with BLS, fungal lesions, insect injury, and abiotic damage. 3. Submit samples for validated diagnosis if needed. 4. Apply suitable preventive and cultural measures. 5. Use products only under current local guidance and labels. 6. Reassess disease progression and document results.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 50,
+        "chunk_id": 52,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.8 What Not to Do",
+        "text": "Do not diagnose BLB from one symptom. Do not equate streaming with Xoo confirmation. Do not assume every wilted seedling has kresek or every dead heart is bacterial. Do not use a variety outside its recommended adaptation without advice. Do not apply excessive nitrogen to compensate for poor appearance. Do not copy rates from old, conflicting, or geographically different advisories, mix products, or use antibiotics unless current rules and the label permit it. Do not attribute a composite trial result to one component.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 83,
+        "chunk_id": 53,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "9.1 Bacterial leaf streak",
+        "text": "BLS, caused by Xoc, is a key differential because it is closely related to Xoo and symptoms overlap. BLS is commonly described as narrow, translucent or water-soaked streaks, often between veins. As lesions age or merge, visual separation becomes less reliable. Use validated pathovar-specific testing when identity matters.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 48,
+        "chunk_id": 54,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "9.2 Brown spot and other fungal diseases",
+        "text": "Brown spot often appears as discrete brown lesions and may be associated with crop stress, whereas typical BLB lesions frequently begin at leaf tips or margins and extend lengthwise. Rice blast may produce spindle-shaped lesions with darker margins and pale centres. These are useful triage clues, not absolute rules; mixed infections can occur.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 53,
+        "chunk_id": 55,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "9.3 Insect injury and abiotic disorders",
+        "text": "Stem-borer injury can cause dead hearts or wilt resembling severe early bacterial disease. Nutrient imbalance, herbicide injury, drought, flooding, and other stresses can also cause discoloration or leaf death. Evaluate distribution, crop history, insect signs, fertilizer/spray records, and symptom progression.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 40,
+        "chunk_id": 56,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "9.4 When to seek laboratory support",
+        "text": "Laboratory confirmation is valuable when symptoms are atypical, multiple diseases are plausible, an outbreak is expanding, a resistant variety appears to have failed, or the result will inform research, surveillance, seed decisions, or a high-cost intervention.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 36,
+        "chunk_id": 57,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "10. References / Source Provenance",
+        "text": "The sources below provide disease descriptions, institutional guidance, variety information, or study-specific evidence. Applicability and metadata vary. Listing a source does not mean every recommendation has been independently confirmed as current. 1. Mew, T. W., Hibino, H., Savary, S., Vera Cruz, C. M., Opulencia, R., Hettel, G. P., et al. (eds.). (2018). Rice Diseases: Biology and Selected Management Practices. IRRI. https://rice-diseases.irri.org/ — Broad reference including bacterial blight and bacterial leaf streak. 2. IRRI Rice Knowledge Bank. “Bacterial blight.” Undated web guidance. https://www.knowledgebank.irri.org/ — General disease guidance; verify current page and local applicability. 3. Elazegui, F. A., & Islam, Z. (2003). Diagnosis of Common Diseases of Rice. International Rice Research Institute. — Diagnostic reference. 4. Mishra, D., Vishnupriya, M. R., Anil, M. G., Konda, K., Raj, Y., & Sonti, R. V. (2013). Pathotype and genetic diversity amongst Indian isolates of Xanthomonas oryzae pv. oryzae. PLoS ONE, 8(12), e81996. https://doi.org/10.1371/journal.pone.0081996 — Historical diversity baseline, not a current pathotype map. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 9 5. Mondal, K. K., et al. (2019). “Survival and transmission of Xanthomonas oryzae pv. oryzae in rice seeds.” Fundamental and Applied Agriculture, 4(1), 680–688. https://doi.org/10.5455/faa.294248 — Study-specific evidence on seed survival/transmission. 6. Ansari, et al. (2020). Study on yield loss associated with BLB. Bangladesh Rice Journal, 23(1). https://doi.org/10.3329/brj.v23i1.46083 — Study-specific results; do not generalize as expected Indian field loss. 7. Behera, S., Behera, S., & Nayak, B. (2024). “Management of Bacterial leaf blight of rice caused by Xanthomonas oryzae pv. oryzae through Integrated approach in western undulating zones of Odisha.” Journal of Cereal Research, 16(1), 37–43. https://doi.org/10.25174/2582-2675/2024/148717 — Composite local field schedule; component effects cannot be separated. 8. Joshi, et al. (2020). Article in Journal of Biosciences, 45, 112. https://doi.org/10.1007/s12038-020-00085-8 — Consult full article to match claims to methods and results. 9. ICAR–Indian Institute of Rice Research. “ICAR-IIRR released four new rice varieties - DRR Dhan 53, DRR Dhan 54, DRR Dhan 55 and DRR Dhan 56.” Updated 6 June 2023. https://icar-iirr.org/en/component/content/article/11-news/147-icar-iirr-released-four-new-rice-varieties — Institutional variety and resistance-gene information. 10. ICAR. “Basmati Rice Varieties.” https://icar.gov.in/en/crop-science/basmati-rice-varieties — Institutional profile for varieties including Pusa Basmati 1718. 11. ICAR. Crop Cultivars, Second Edition. https://icar.gov.in/sites/default/files/2022-06/Crop-Cultivars-2nd-Edition.pdf — Variety traits and regional suitability. 12. TNAU. September 2023, Thanjavur district crop/disease forecast advisory. — Source-specific chemical recommendations noted in Section 8.4; current label status not established here. 13. ICAR–Central Rice Research Institute. Naveen package of practices (2008; hosted 2018). — Historical guidance, not proof of current pesticide registration. 14. ICAR–National Rice Research Institute. October 2026 BLB advisory (as recorded in available project notes). — Conflicting quantity statements were not reconciled; confirm with issuing institution. 15. ICAR. Kharif Agro-Advisories for Farmers 2025. https://icar.gov.in/sites/default/files/Circulars/ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf — Institutional advisory; chemical directions still require current label checks.",
+        "page_numbers": [
+            8,
+            9
+        ],
+        "word_count": 456,
+        "chunk_id": 58,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.1 Diagnosis and pathovar certainty",
+        "text": "Field symptoms are presumptive. Streaming is not pathovar-specific. Generic 16S rDNA PCR alone may not distinguish Xoo from Xoc. Use a validated assay with appropriate controls when pathovar-level confirmation is important.",
+        "page_numbers": [
+            9
+        ],
+        "word_count": 31,
+        "chunk_id": 59,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.2 Seed-related evidence",
+        "text": "Seed infestation, survival, and seed-to-plant transmission are different endpoints. The cited Bangladesh pot-scale study should not be generalized into a claim that seed transmission is a major commercial route in all Indian seed systems.",
+        "page_numbers": [
+            9
+        ],
+        "word_count": 34,
+        "chunk_id": 60,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.3 Yield-loss claims",
+        "text": "Do not present one severe-loss estimate as universal expected loss. Yield effects depend on cultivar, pathogen population, crop stage, season, inoculation pressure, and management. The cited Bangladesh artificial-inoculation study is study-specific.",
+        "page_numbers": [
+            9
+        ],
+        "word_count": 31,
+        "chunk_id": 61,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.4 Variety resistance and durability",
+        "text": "Resistance claims depend on the variety profile, tested pathogen population, and target region. ICAR describes Pusa Basmati 1718 as a marker-assisted BLB-resistant version for Basmati areas; ICAR-IIRR describes DRR Dhan 53 as carrying multiple resistance genes. Current seed availability, local adaptation, and durability require verification.",
+        "page_numbers": [
+            9
+        ],
+        "word_count": 45,
+        "chunk_id": 62,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.5 Chemical advice and regulation",
+        "text": "Product names, formulations, rates, PHI, PPE, and tank mixes must be confirmed from current official labels and local authority guidance. Conflicting advisory quantities were not harmonized. This document is not a pesticide label.",
+        "page_numbers": [
+            9
+        ],
+        "word_count": 33,
+        "chunk_id": 63,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.6 Biological and natural interventions",
+        "text": "A successful composite treatment in one region or season does not prove each component is independently effective. Product identity, strain, formulation, quality, and conditions matter. Experimental natural preparations should not be described as proven cures without reproducible evidence. RICE BACTERIAL LEAF BLIGHT | VERIFIED KNOWLEDGE BASE Technical reference • October 2026 Page 10",
+        "page_numbers": [
+            9,
+            10
+        ],
+        "word_count": 53,
+        "chunk_id": 64,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.7 Known evidence gaps",
+        "text": "Further verification is needed for a current district-level Xoo pathotype map; current product-by-product registration and labels; full official copies of conflicting 2026 advisory text; PHI/PPE for any proposed intervention; commercial relevance of seed transmission in the target seed system; and current seed availability/local performance of individual resistant cultivars.",
+        "page_numbers": [
+            10
+        ],
+        "word_count": 48,
+        "chunk_id": 65,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11.8 Responsible interpretation",
+        "text": "This document preserves all required sections while distinguishing established disease biology from limited findings. An explicit evidence gap is preferable to an unsupported statement. Consult a plant pathologist or local agricultural extension office for field-specific decisions. Document status: Version 1.0 generated for review. It is a structured evidence-aware knowledge base, not a substitute for checking full source texts or current local product labels.",
+        "page_numbers": [
+            10
+        ],
+        "word_count": 63,
+        "chunk_id": 66,
+        "document_id": "rice_bacterial_leaf_blight_verified_knowledge_base",
+        "document_name": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf"
+    }
+]

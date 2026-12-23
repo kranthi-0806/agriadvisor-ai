@@ -1,0 +1,12 @@
+{
+    "brown_spot_rice": {
+        "filename": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf",
+        "sha256": "108de6efb89b214966b2929dbb946fb3fd9b42c6300577f7e2fa9c992feaeca0",
+        "chunk_count": 24
+    },
+    "rice_bacterial_leaf_blight_verified_knowledge_base": {
+        "filename": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf",
+        "sha256": "25be9ccac1dc030d5b6ecef0007049cbe1df95c1808926e0dfbfa1cf9980bcb3",
+        "chunk_count": 66
+    }
+}

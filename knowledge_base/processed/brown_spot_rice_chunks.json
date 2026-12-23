@@ -1,0 +1,272 @@
+[
+    {
+        "section": "Introduction",
+        "text": "Brown Spot of Rice: Evidence-Based Disease Knowledge Document Scope and evidence rule. This document prioritizes IRRI disease guidance and verified institutional/peer- reviewed material available in the selected sources. Recommendations are not presumed to be current pesticide- label instructions. Where a source does not disclose a requested parameter, it is reported as not found rather than inferred.",
+        "page_numbers": [
+            1
+        ],
+        "word_count": 56,
+        "chunk_id": 1,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "1. Basic Information",
+        "text": "• Disease: Brown spot of rice; also called brown leaf spot and, in some sources, Helminthosporium leaf spot. • Host: Rice (Oryza sativa L.). • Causal organism: Bipolaris oryzae (Breda de Haan) Shoemaker, a filamentous ascomycete fungus. IRRI’s rice diagnostic manual uses B. oryzae as the causal name; Helminthosporium oryzae and Drechslera oryzae occur in older literature, while Cochliobolus miyabeanus is used for the sexual morph in some taxonomic treatments. Nomenclature has changed with generic reclassification and fungal one-name rules; historical names should not be treated as evidence of a different disease without checking the context. [2][8] • Plant parts: coleoptile, leaves, leaf sheaths, panicle branches, glumes, spikelets and grains; roots may also be affected at the seedling stage. [1][2] • Description: a seed-associated and airborne-spore-dispersed fungal disease expressed as seedling blight, foliar lesions and grain/panicle discoloration. Symptom severity varies with cultivar and growing conditions. [1] • Taxonomy note: older labels include Helminthosporium oryzae and Drechslera oryzae; a 2025 review refers to Cochliobolus miyabeanus as teleomorph. Because fungal taxonomy and naming conventions evolved, these terms are historical taxonomic usages, not three independently demonstrated causal agents. [2][8]",
+        "page_numbers": [
+            1
+        ],
+        "word_count": 186,
+        "chunk_id": 2,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "2. Occurrence and Importance",
+        "text": "Brown spot is reported globally across rice-growing regions. IRRI characterizes it as widespread and historically under-recognized; its disease page describes occurrence in lowland South and Southeast Asia, including unflooded and nutrient-deficient settings. The evidence set includes field reports/reviews from India, Bangladesh, Brazil, Nepal, Pakistan, Iran, the Philippines and Sri Lanka, but does not support a complete country-by-country inventory. [1][3] In India, occurrence is documented in Punjab and central India (Rewa, Madhya Pradesh), with disease research also reported from Jammu and other rice-producing regions. In the Rewa cultivar-screening study (2019–2020; irrigated, natural infection), disease intensity differed substantially among the twelve tested cultivars; the authors reported greater intensity in local landraces than improved entries, with IR-64 lowest in that trial. This is site- and season-specific, not a universal cultivar ranking. [7][16] The disease occurs in upland/rainfed as well as lowland rice, and can affect seedlings through grain-filling stages. IRRI identifies maximum tillering through ripening as a particularly consequential window. A global review reports yield-loss estimates spanning 4–52%, but also states that accurate systematic estimates are lacking; this range must not be interpreted as a general expected loss. IRRI gives average and severe-field loss statements, but does not provide study-specific location, cultivar, year or method on that page, so those figures are not portable to an individual farm. [1][3] A Brazilian study of eleven field trials at two sites over three seasons found seed-borne inoculum sometimes increased early epidemic progress and reduced stand density, but did not measurably reduce yield in those trials; the authors noted compensatory tillering as a possible explanation and weather dependence of early disease. This contrasts with broad yield-loss ranges from reviews and underscores strong context dependence. [5] Outbreaks and prevalence: The collected sources do not provide a verified, comparable outbreak chronology, district-level prevalence map, or India-wide incidence survey. Local research plots and cultivar trials demonstrate occurrence and variation, but they are not prevalence surveys. An outbreak should therefore be described only when a source documents its location, season/year, crop stage, affected area or incidence, and method of assessment; those details are not consistently available here.",
+        "page_numbers": [
+            1
+        ],
+        "word_count": 347,
+        "chunk_id": 3,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "3. Symptoms",
+        "text": "Seedling Small circular brown or yellow-brown lesions develop on coleoptiles; lesions may girdle the coleoptile, distort primary/secondary leaves and occasionally accompany blackened roots. Affected seedlings may be stunted or die. IRRI reports seedling lesions that can distort emerging leaves. [2][1] 1 Root Root blackening is reported in some infected seedlings; no reliable source in the selected evidence gives a consistent field-stage root symptom pattern beyond this. [2] Leaf Early spots are small, circular and dark brown to purple-brown. Mature lesions are circular to oval, with a light- brown/gray centre and reddish-brown margin. On susceptible varieties lesions can enlarge; IRRI reports 5–14 mm lesions on susceptible varieties, while resistant varieties may show pinhead-sized spots. Severe lesions coalesce and kill larger leaf areas or whole leaves. [1][2] Sheath, stem, node, panicle and flower Leaf-sheath lesions resemble leaf lesions. Dark brown to black oval spots/discoloration can occur on glumes and panicle branches; spikelets/florets can be infected, impairing grain filling. The selected sources do not establish characteristic brown-spot lesions on rice stem nodes or flowers as separate diagnostic categories. Treat these entries as “not sufficiently verified,” not as proof that they can never be affected. [1] Grain / seed Infected grain may be spotted or discolored (“pecky rice”), and florets can show incomplete/disrupted filling; infected seeds may produce unfilled grains or discolored seed. [1][2] Progression Early: seedling coleoptile/root infection or small dark leaf flecks. Intermediate: lesions expand into circular/oval gray- or tan-centred spots with darker reddish margins. Advanced: lesions merge, extensive leaf necrosis/wilting occurs, and glumes/grains may discolor or fill poorly. Lesion size and appearance vary by cultivar and environment. [1][2]",
+        "page_numbers": [
+            1,
+            2
+        ],
+        "word_count": 267,
+        "chunk_id": 4,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "4. Disease Development",
+        "text": "Survival and primary inoculum. IRRI identifies infected seed, volunteer rice, infected rice debris and weeds as field sources and reports survival in seed for more than four years. Infected seed can carry the fungus in multiple kernel tissues; a transmission study detected infection in embryo, endosperm, palea, lemma, rachilla and sterile lemma. [1][4] Infection and symptom development. In a seed-to-seedling assay, symptoms appeared on coleoptile and roots 7–14 days after inoculation, followed by first-leaf symptoms at 3–4 weeks; some seedlings later browned and died. These timings are from the reported assay and should not be treated as a universal field incubation period. [4] The sources reviewed do not provide a sufficiently verified, disease-specific description of the exact penetration route or a single universal incubation period under field conditions; these details should not be inferred from symptom timing alone. Reproduction and secondary spread. The asexual conidia of B. oryzae disperse through air; IRRI identifies plant-to-plant airborne spread. Rain splash is plausible for many foliar fungi but was not explicitly established in the selected reliable disease-specific sources; it is therefore not asserted here. IRRI describes air spread, while a recent review characterizes the disease as polycyclic with seed and airborne conidia contributing to spread. [1][8] End-of-season cycle. Infected seed, residues, volunteer rice and weeds are identified as inter-season sources. Specific roles of soil as a long-term reservoir, survival structures, alternate-host species and irrigation-water trans- mission were not sufficiently documented in the selected sources. [1]",
+        "page_numbers": [
+            2
+        ],
+        "word_count": 242,
+        "chunk_id": 5,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "5. Favorable Conditions",
+        "text": "IRRI reports disease development at relative humidity of 86–100%, temperatures of 16–36°C, and 8–24 hours of leaf wetness for infection; these are broad guidance values, not a single experimentally optimized range. It also associates disease with unflooded, nutrient-deficient or toxic-substance-accumulating soils. [1] Water stress/drought, poor soil fertility and low-input production are repeatedly associated with brown spot in reviews. In the Rewa study, low rainfall/temperature was described as conducive in the local context, while the discussion cites water shortage and high soil temperature; the internal phrasing is not sufficient to infer a universal weather optimum. In the Brazilian trials, above-normal early-season rainfall coincided with vegetative-stage disease in three trials. These observations are not mutually reducible to one weather rule: rainfall, leaf wetness, crop stage, soil water and field environment differ. [3][7][5] 2 Nutrient imbalance and deficiency are relevant risk correlates; IRRI recommends correcting soil fertility based on monitoring and specifically mentions silicon amendment for low-silicon soils. Do not infer that excessive nitrogen is a universal driver: the selected sources do not establish a consistent disease-specific response across settings. [1][3] Status of other requested conditions: The selected reliable sources do not establish a universal quantitative threshold for rainfall, soil moisture, waterlogging, irrigation depth/schedule, soil pH, nitrogen or potassium dose, micronutrient concentration, plant density, or a particular planting season. Water stress and low fertility are reported associations, not a stand-alone diagnostic test. Local weather observations and soil/plant tests are needed before translating these associations into field decisions.",
+        "page_numbers": [
+            2,
+            3
+        ],
+        "word_count": 244,
+        "chunk_id": 6,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "6. Transmission / Spread",
+        "text": "• Primary infection route: infected seed is a documented source of infected seedlings and early disease. Seed-to-seedling transmission was demonstrated experimentally; the relative importance of seed versus residue/volunteer inoculum varies with setting. [1][4] • Within-crop spread: airborne conidia spread from plant to plant; infected seed and airborne conidia contribute to nursery and field epidemics. [1][8] • Other field sources: volunteer rice, infected crop debris and weeds are listed by IRRI. The selected sources do not validate insects/vectors, machinery, human movement or irrigation water as transmission routes. Short-distance spread is supported for airborne conidia within crops; a quantitative dispersal distance was not found. [1] • Long-distance spread: seed movement is a plausible pathway given demonstrated seed-borne infection, but no quantified distance or contribution estimate was found in the selected sources. [4]",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 130,
+        "chunk_id": 7,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.1 Field diagnosis",
+        "text": "Look for circular/oval brown leaf lesions with pale gray/tan centres and reddish-brown margins, especially from tillering onward, and check for matching lesions on sheaths and dark glume/grain discoloration. Seedling blight, a patchy stand and seed discoloration can provide supporting clues. Blast may resemble brown spot; IRRI advises checking the more circular brown lesion and gray centre/red margin. [1]",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 58,
+        "chunk_id": 8,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.2 Microscopic identification",
+        "text": "The IRRI diagnostic manual describes conidia as curved/boat- or club-shaped, with 6–14 transverse septa, dimen- sions 63–153 × 14–22 μm, and a sometimes slightly protruding hilum; conidiophores are multiseptate and may be solitary or bundled. These dimensions are source-specific morphological descriptions, not a substitute for molecular or pathogenicity confirmation. [2]",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 50,
+        "chunk_id": 9,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.3 Laboratory diagnosis",
+        "text": "Reported approaches include isolation and morphological characterization of fungal structures. Molecular charac- terization has been used in population/genetic studies; the selected sources do not document a validated routine disease-specific PCR/qPCR/ELISA diagnostic protocol with assay targets, controls and performance metrics. Ac- cordingly, such tests should not be represented here as a standardized diagnostic kit. [2][16]",
+        "page_numbers": [
+            3
+        ],
+        "word_count": 54,
+        "chunk_id": 10,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.4 Differential diagnosis",
+        "text": "Similar disease/disorder Similar symptom Distinguishing feature How to confirm Source Rice blast Brown leaf spots with gray centres; lesions may coalesce Blast lesions are typically spindle/elliptical with brown borders and gray centres; brown spot lesions are more circular/oval with reddish-brown margins Compare lesion geometry and margins; microscopy/lab confirmation if uncertain [2][1] 3 Similar disease/disorder Similar symptom Distinguishing feature How to confirm Source Narrow brown spot Brown leaf lesions, often late season Short, narrow linear lesions, commonly late growth stage, rather than broad oval lesions Examine lesion shape and distribution; microscopy if needed [2] Leaf scald Necrotic leaf lesions/blight Alternating tan and dark-brown zones often begin at leaf edges/tips Look for edge-originating zonate lesions; confirm pathogen if ambiguous [2] Bacterial leaf streak/blight Leaf browning and necrosis Water-soaked streaks between veins or margin-originating water-soaked lesions; bacterial ooze may assist for bacterial diseases Inspect lesion origin/vein pattern; laboratory diagnosis when unclear [2] Nutrient deficiency, water stress or toxic soil disorder Stunting, chlorosis, necrosis Often tied to soil/water patterns and lacks characteristic fungal lesion morphology; abiotic disorders can resemble disease Field pattern plus soil/plant analysis; isolate pathogen where disease confirmation matters [2]",
+        "page_numbers": [
+            3,
+            4
+        ],
+        "word_count": 188,
+        "chunk_id": 11,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "7.5 Diagnostic limitations",
+        "text": "Symptoms vary with host variety, environment and pathogen population, and multiple rice diseases and abiotic disorders may produce spots or necrosis. Field appearance alone may therefore be insufficient where management decisions depend on pathogen identity; use microscopy/isolation and, where a validated local protocol exists, molecular confirmation. [2]",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 47,
+        "chunk_id": 12,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.1 Prevention",
+        "text": "Use healthy, high-quality seed; consider certified/health-tested seed where available. Resistant varieties are a relevant preventive option, but resistance is cultivar- and region-dependent. IRRI recommends fertility monitoring and correction; it also describes hot-water seed treatment at 53–54°C for 10–12 minutes, preceded by an eight-hour cold-water presoak, as an approach to control primary seed infection at the seedling stage. Validate treatment locally for seed viability and protocols. [1][7] Field sources include residues, volunteer rice and weeds; sanitation and management of these sources are supported as prevention concepts, although comparative field efficacy/detailed implementation rates were not provided. [1]",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 95,
+        "chunk_id": 13,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.2 Cultural Management",
+        "text": "Prioritize diagnosis of nutrient constraints and correction based on soil testing rather than blanket fertilizer ap- plication. IRRI identifies unflooded/nutrient-deficient or toxic soils as disease-associated and advises monitoring soil nutrients; silicon amendment is mentioned for low-silicon soils. Evidence in this source is advisory-level, not a quantified multi-location dose recommendation. [1] Avoid intentional water stress where feasible, but do not prescribe a universal irrigation regime: disease response varies with season and environment. The Brazil field trials demonstrate that seed-inoculum effects on early disease depended on seasonal weather. Specific crop rotation, spacing, sowing date or residue-incorporation rates were not found in the selected reliable sources. [5] 4",
+        "page_numbers": [
+            4
+        ],
+        "word_count": 105,
+        "chunk_id": 14,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.3 Seed Treatment",
+        "text": "Hot-water treatment described by the IRRI Brown Spot page — institutional guidance. The page describes presoaking seed in cold water for eight hours, followed by hot-water treatment at 53–54°C for 10–12 minutes. The source does not specify the water-to-seed ratio or water-bath volume in the retrieved material. These omissions matter because temperature control and seed viability can be affected by treatment conditions. Validate the protocol with an authoritative local seed-health service before treating valuable seed. [1] Separate IRRI seed-health manual protocol. The IRRI seed-health manual describes 50–54°C for 15 minutes. This is a distinct protocol and is deliberately not combined with the 8-hour presoak/53–54°C/10–12-minute protocol above. The collected evidence does not provide a common water-to-seed ratio that would make the two protocols interchangeable. [15] Chemical seed treatment. IRRI lists iprodione, propiconazole, azoxystrobin, trifloxystrobin and carbendazim among chemical seed-treatment examples. The selected IRRI disease page does not provide a complete dose, formulation, seed quantity, water quantity, treatment duration or current registration status for each. Therefore, these names are evidence of institutional guidance only, not a usable treatment recipe. Check the current local product label and extension guidance. [1] Biological/natural seed treatment. The collected reliable sources did not provide a complete, validated farmer-ready protocol for a biological or natural seed treatment with all required formulation, dose, duration and seed-safety details.",
+        "page_numbers": [
+            5
+        ],
+        "word_count": 218,
+        "chunk_id": 15,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.4 Chemical Management",
+        "text": "The following Indian institutional advisories provide actionable source-specific examples, but the rates must remain tied to the advisory date and formulation. They are not combined into a single universal recommendation. Before use, confirm the current product label, local registration, target disease, crop stage, water volume, pre-harvest interval (PHI), protective equipment and maximum permitted applications. Source and advisory date Active ingredient / product formulation Rate reported by source Water volume / area Application details and limitations Evidence level ICAR–NRRI agro-advisory, March 2025 Carbendazim 12% + Mancozeb 63% WP 500 g/acre 200 L/acre Advisory rate for brown spot; confirm current label and local applicability before use. Official institutional advisory; current label not independently established here [12] ICAR–NRRI advisory, March 2024 Propiconazole 25 EC 200 mL/acre 200 L/acre Source-specific advisory rate; do not convert to another formulation or assume current label status. Official institutional advisory [13] ICAR–NRRI advisory, March 2024 Carbendazim 12% + Mancozeb 63% WP 500 g/acre 200 L/acre Kept separate from other formulations and rates. Official institutional advisory [13] ICAR–NRRI advisory, April 2019 Mancozeb 3 g/L 200 L spray solution/acre Historical advisory; formulation details and present label status must be checked. Historical institutional advisory [14] 5 Source and advisory date Active ingredient / product formulation Rate reported by source Water volume / area Application details and limitations Evidence level ICAR–NRRI advisory, April 2019 Propiconazole 1 mL/L 200 L spray solution/acre Historical advisory; formu- lation/label details must be checked before use. Historical institutional advisory [14] Study-specific experimental results (not farmer-ready instructions). The full operational details re- quested for these studies—formulation-specific dose, spray volume, crop stage, application dates, repeat interval, maximum applications, compatibility, PPE and PHI—were not all available in the retrieved summaries. Missing values are intentionally not reconstructed. • Tebuconazole 25.9% EC: the evidence audit reports 2000 ppm (0.2%) as the strongest treatment in one specific 2025 evaluation. The accessible record does not supply enough operational details to turn this into a field instruction. Treat it as a study-specific result, not an official recommendation. [6] • Difenoconazole 25% EC, isoprothiolane 40% EC, kasugamycin 3% SL, kitazin 48% EC, propineb 70% WP and thifluzamide 24% SC: these products/active ingredients were included in a comparative evaluation, but the accessible abstract did not establish complete individual dose and schedule details. No rate is prescribed here. [6] • IRRI-listed seed-treatment fungicides: iprodione, propiconazole, azoxystrobin, trifloxystrobin and car- bendazim are listed by IRRI as examples, but the selected page does not supply full current-use label details. They are not substitutes for checking current local registration and labels. [1] • Experimental Indian and Nepal field rates: studies reported propiconazole at 0.1% (Pusa/Bihar), 2 mL/L (Nepal), 1 mL/L (Prayagraj) and 1 g/L (Rewa); these rates are kept separate because they come from different locations, formulations/contexts and study schedules. Nepal also tested SAAF (carbendazim 12% + mancozeb 63%) at 2 g/L. These are experimental study rates, not interchangeable rates or a current national recommendation. Full schedule and safety details are incomplete in the collected summaries. Interpretation: A study’s ranking of efficacy does not by itself establish a farmer-ready dose. Current registration, exact formulation, crop stage, spray volume, PHI, PPE and maximum permitted applications must be verified from the current local label and extension authority.",
+        "page_numbers": [
+            5,
+            6
+        ],
+        "word_count": 534,
+        "chunk_id": 16,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.5 Biological Management",
+        "text": "A 2025 Indian study evaluated Bacillus subtilis isolates, Trichoderma harzianum and Pseudomonas fluorescens in vitro and in field conditions; T. harzianum was reported as the most effective individual biocontrol agent in both settings. Accessible abstract material does not specify dose/formulation or enough treatment details for farmer instructions. A separate laboratory/greenhouse study found selected bacterial isolates reduced disease severity up to 90%, but this is pre-commercial experimental evidence, not an established field product recommendation. [6][10]",
+        "page_numbers": [
+            6
+        ],
+        "word_count": 74,
+        "chunk_id": 17,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.6 Organic / Natural Management",
+        "text": "Natural materials are included because preliminary evidence exists, but the evidence level determines what can responsibly be recommended. A natural substance is not automatically safe, non-phytotoxic or effective under field conditions. Clove oil and lemongrass oil — laboratory evidence only. A 2025 poisoned-food assay reported 75.6% fungal-growth inhibition with clove oil at 500 ppm and 64.9% with lemongrass oil at 500 ppm. The retrieved summary does not characterize the active compound, solvent, formulation, crop-safe preparation or field spray method. These laboratory concentrations must not be converted into spray recipes. [9] Soapnut, garlic, datura and Ocimum extracts — laboratory evidence only. The same in-vitro study tested soapnut extracts at 1–3% and reported 61–86% inhibition depending on concentration. Garlic, datura and Ocimum extracts were also screened at 1–3%, but individual results and preparation details were incomplete in the accessible summary. These concentrations describe a laboratory assay, not a validated foliar treatment. [9] Garlic and neem — limited field-study evidence. A Prayagraj study summary reported 10% garlic and 10% neem foliar treatments, alongside Trichoderma harzianum seed dressing at 0.1%. The collected summary did not sufficiently specify extraction method, solvent, dose basis, spray volume, frequency, crop stage or phytotoxicity 6 assessment. Therefore, these results should be cited as preliminary field-study evidence, not presented as a complete farmer-ready recipe. [6] Practical conclusion. No selected source provides a fully specified, locally validated natural treatment with reliable preparation instructions, field efficacy, safe crop dose and phytotoxicity information. Do not advise farmers to spray these materials based only on the percentages or ppm values reported in laboratory studies.",
+        "page_numbers": [
+            6,
+            7
+        ],
+        "word_count": 260,
+        "chunk_id": 18,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.7 Integrated Disease Management",
+        "text": "IRRI-supported components include healthy/resistant seed, soil-fertility correction, residue/volunteer/weed source awareness and—where appropriate—seed treatment. These are individually supported management components; the selected IRRI page does not document a directly tested combined package. A 2025 Indian field study reports activity of T. harzianum and fungicide treatments, but accessible evidence does not establish a generalizable joint schedule or exact dose. Accordingly, no untested combination is prescribed here. [1][6]",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 65,
+        "chunk_id": 19,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "8.8 What Not to Do",
+        "text": "• Do not sow known infected seed where healthy seed is available; infected seed can transmit the pathogen to seedlings. [1] • Do not treat one review’s 4–52% loss range or IRRI’s general loss statements as an expected farm-level loss; estimates vary and systematic estimates are limited. [3] • Do not turn in-vitro botanical or essential-oil concentrations into field spray rates. [9] • Do not apply fungicides based only on historical recommendations without checking current local registration, label dose, crop stage, PHI, PPE and resistance-management instructions; these details were not all available in the disease sources reviewed. [1][6] • Do not identify every brown rice leaf lesion as brown spot; blast, narrow brown spot, leaf scald and abiotic disorders can resemble it. [1][2]",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 123,
+        "chunk_id": 20,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "9. Similar Diseases / Differential Diagnosis",
+        "text": "The field comparison is in Section 7.4. The strongest visual distinctions in the selected IRRI diagnostic source are lesion geometry (oval/spindle for blast; short linear for narrow brown spot; edge-originating zonate lesions for leaf scald) and whether bacterial lesions are water-soaked or vein-associated. Brown spot’s characteristic pattern is circular/oval lesions with a gray/tan centre and reddish-brown margin. For unresolved cases, laboratory confirmation is prudent. [1][2]",
+        "page_numbers": [
+            7
+        ],
+        "word_count": 65,
+        "chunk_id": 21,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "10. References / Source Provenance",
+        "text": "1. International Rice Research Institute (IRRI). “Brown spot.” IRRI Rice Knowledge Bank. URL: http://knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot. Publi- cation date not stated in retrieved page. Source type/evidence: institutional rice disease resource; symptoms, favorable conditions, survival sources, loss overview and management guidance. 2. Elazegui, F. and Islam, Z. Diagnosis of Common Diseases of Rice. International Rice Research Institute, 2003. URL: http://www.knowledgebank.irri.org/images/docs/diagnostic-of-common-diseases-of- rice.pdf. Source type/evidence: institutional diagnostic manual; symptom and morphology descriptions, differential diagnosis. 3. Barnwal, M.K. et al. (2013). “A review on crop losses, epidemiology and disease management of rice brown spot to identify research priorities and knowledge gaps.” European Journal of Plant Pathology 136, 443–457. DOI: 10.1007/s10658-013-0195-6. Source type/evidence: review; loss range and evidence gaps. 4. Van Ba, V. and Sangchote, S. (2006). “Seed borne and transmission of Bipolaris oryzae, the causal pathogen of brown spot of rice.” Kasetsart Journal (Natural Science) 40, 353–360. DOI: not available in selected record. Source type/evidence: seed-transmission study. 5. Schwanck, A.A. et al. (2015). “Bipolaris oryzae seed borne inoculum and brown spot epidemics in the subtropical lowland rice-growing region of Brazil.” European Journal of Plant Pathology 142, 875–885. DOI: not available in selected record. Source type/evidence: multi-site, multi-season field study. 6. Maurya, N. et al. (2025). “Evaluating the Efficacy of Fungicides and Biocontrol agents against Bipolaris oryzae, the causal agent of Brown Spot of Rice.” Indian Journal of Agricultural Sciences 95(7). DOI: 10.56093/ijas.v95i7.146308. Source type/evidence: laboratory and field comparative study (kharif 2021– 22); accessible abstract supports comparative efficacy but not dose-level prescriptions. 7. Pandey, S. (2024). “Assessment of Apparent Infection Rate and Disease Intensity of Bipolaris oryzae in Different Cultivars of Rice in Central India.” Asian Science Bulletin. DOI/volume/pages not available in selected record. Source type/evidence: cultivar screening under irrigated natural-infection conditions in Rewa, Madhya Pradesh, 2019–2020. 7 8. Sudhasha, S. et al. (2025). “An interpretative review on a catastrophic pathogen Bipolaris oryzae causing rice brown spot disease.” Plant Science Today. DOI/volume/pages not available in selected record. Source type/evidence: review; disease cycle and spread overview. Taxonomic wording should be cross-checked against current nomenclature. 9. B.K. et al. (2025). “In vitro Efficacy of Essential Oils, Fungicides and Botanicals Against Bipolaris oryzae Causing Brown Spot of Rice.” Full bibliographic volume/pages/DOI not available in selected record. Source type/evidence: laboratory poisoned-food assay; not field efficacy. 10. “Efficiency of bacterial isolates on suppressing brown spot in rice plants.” Full author/year/journal details not available in selected record. Source type/evidence: laboratory and greenhouse screening; experimental biological-control evidence only. 11. Kaboré, K.H., Kassankogno, A.I. and Tharreau, D. (2025). “Brown spot of rice: Worldwide disease impact, phenotypic and genetic diversity of the causal pathogen Bipolaris oryzae, and management of the disease.” Plant Pathology 74(4), 908–922. DOI: 10.1111/ppa.14075. Source type/evidence: review; global disease, diversity and management synthesis. 12. ICAR–National Rice Research Institute (NRRI). Agro-Advisory, March 2025, English. URL: https://icar-nrri.in/wp-content/uploads/2025/03/AAS_March_2025_II_English.pdf. Source type/evidence: official institutional advisory; source-specific brown-spot fungicide rate and spray-water volume. 13. ICAR–National Rice Research Institute (NRRI). Agro-Advisory, March 2024, English. URL: https://icar-nrri.in/wp-content/uploads/2024/03/AAS_March_2024_I_English.pdf. Source type/evidence: official institutional advisory; source-specific brown-spot treatment rates. 14. ICAR–National Rice Research Institute (NRRI). Agro-Advisory, April 2019, English. URL: https://icar-nrri.in/wp-content/uploads/2019/04/AAS_April_19_I_english.pdf. Source type/evidence: historical institutional advisory; source-specific rates; not proof of current registration. 15. International Rice Research Institute (IRRI). Seed Health: Rice Seed Health and Seed Treatment Diagnostic Manual. URL: https://books.irri.org/9712200493_content.pdf. Source type/evidence: insti- tutional seed-health manual; separate hot-water protocol of 50–54°C for 15 minutes. 16. Authors listed as “Authors Info” in the retrieved record (full author metadata not confirmed). (2026). “A review on management strategies for brown spot disease in rice: Insights from Nepal.” CABI Reviews. URL/DOI and complete bibliographic details were not confirmed in the collected record. Source type/evidence: review/background context; use",
+        "page_numbers": [
+            7,
+            8
+        ],
+        "word_count": 600,
+        "chunk_id": 22,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "10. References / Source Provenance",
+        "text": "(NRRI). Agro-Advisory, April 2019, English. URL: https://icar-nrri.in/wp-content/uploads/2019/04/AAS_April_19_I_english.pdf. Source type/evidence: historical institutional advisory; source-specific rates; not proof of current registration. 15. International Rice Research Institute (IRRI). Seed Health: Rice Seed Health and Seed Treatment Diagnostic Manual. URL: https://books.irri.org/9712200493_content.pdf. Source type/evidence: insti- tutional seed-health manual; separate hot-water protocol of 50–54°C for 15 minutes. 16. Authors listed as “Authors Info” in the retrieved record (full author metadata not confirmed). (2026). “A review on management strategies for brown spot disease in rice: Insights from Nepal.” CABI Reviews. URL/DOI and complete bibliographic details were not confirmed in the collected record. Source type/evidence: review/background context; use cautiously because the author metadata in the retrieved record is incomplete. Source provenance note: Some database records provided abstracts or source summaries rather than complete articles. The IRRI seed-health manual describes a separate hot-water protocol of 50–54°C for 15 minutes; this is not merged with the IRRI Brown Spot page protocol of an eight-hour presoak followed by 53–54°C for 10–12 minutes. Water-to-seed ratio and seed viability checks were not fully established in the collected material. [15] Evidence-status audit of remaining schema fields: No sufficiently verified values were found in the col- lected sources for a routine validated PCR/qPCR/ELISA test with performance characteristics; disease-specific penetration mechanics; consistent stem-node or flower symptoms; universal rainfall/soil-pH/nutrient thresholds; transmission by insects, machinery, people or irrigation water; or a validated national outbreak map. These are evidence gaps, not proof that a process never occurs. Where volume, DOI, methods or exact treatment parame- ters were not available from the retrieved source, they are explicitly marked unavailable/not reported rather than reconstructed.",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 263,
+        "chunk_id": 23,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    },
+    {
+        "section": "11. Safety / Evidence Notes",
+        "text": "• Pesticide registration, label rate, crop stage, PHI, PPE, mixing compatibility and maximum sprays must be verified against current local labels and extension guidance; historical or abstract-only recommendations are not a substitute. • Formulation and concentration are material; do not assume formulations with different percentages or types are interchangeable. • Experimental treatments are identified as experimental. Laboratory/in-vitro inhibition and greenhouse/pot results do not establish field effectiveness or farmer-ready rates. • Natural materials are not automatically safe, effective or non-phytotoxic; phytotoxicity and field performance were not available for several botanical results. • Visual diagnosis can be confounded by other rice diseases and abiotic disorders; confirm diagnostically con- sequential cases. • Yield-loss estimates conflict and are context-dependent; the selected review explicitly notes a lack of accurate systematic estimates. Do not use a generalized percentage as a farm forecast. [3] • Important gaps in the selected reliable sources: complete India-wide prevalence/incidence maps; harmonized quantitative yield-loss estimates by cultivar and production ecology; local diagnostic assay validation; and fully specified, current pesticide and farmer-ready natural/biological treatment protocols. 8",
+        "page_numbers": [
+            8
+        ],
+        "word_count": 173,
+        "chunk_id": 24,
+        "document_id": "brown_spot_rice",
+        "document_name": "Brown_Spot_Rice_Verified_Knowledge_Base.pdf"
+    }
+]
