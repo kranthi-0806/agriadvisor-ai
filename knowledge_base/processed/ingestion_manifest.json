@@ -8,5 +8,11 @@
         "filename": "Rice_Bacterial_Leaf_Blight_Verified_Knowledge_Base.pdf",
         "sha256": "25be9ccac1dc030d5b6ecef0007049cbe1df95c1808926e0dfbfa1cf9980bcb3",
         "chunk_count": 66
+    },
+    "agriadvisor_sync_test": {
+        "filename": "agriadvisor_sync_test.pdf",
+        "sha256": "417dfe2795188f5aa9b4ed0071e1b31bfc8bbe7bb2ed9999a2fa1ae87d9c4c67",
+        "chunk_count": 1,
+        "version": "417dfe279518"
     }
 }

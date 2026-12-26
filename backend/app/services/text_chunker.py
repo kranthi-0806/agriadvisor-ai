@@ -2,21 +2,64 @@
 import re
 
 
-# Recognize numbered document headings, not numeric table values.
-HEADING_PATTERN = re.compile(
-    r"^\s*(?:[1-9]|1[01])(?:\.\d+)*\.?\s+[A-Z][A-Za-z0-9 ,&()/-]*\s*$"
+# Numbered headings:
+# 1 Introduction
+# 1. Introduction
+# 1.1 Disease Symptoms
+# Section 1: Introduction
+NUMBERED_HEADING_PATTERN = re.compile(
+    r"^\s*(?:(?:section|chapter)\s+)?"
+    r"\d{1,2}(?:\.\d+)*[.)]?\s*[:\-–]?\s+"
+    r"[A-Za-z][A-Za-z0-9 ,&()/'\-–:]*\s*$",
+    re.IGNORECASE
 )
+
+# Explicit section or chapter headings:
+# Section: Introduction
+# Chapter: Disease Management
+EXPLICIT_HEADING_PATTERN = re.compile(
+    r"^\s*(?:section|chapter)\s*[:\-–]\s*"
+    r"[A-Za-z][A-Za-z0-9 ,&()/'\-–:]*\s*$",
+    re.IGNORECASE
+)
+
+# Uppercase headings:
+# INTRODUCTION
+# DISEASE MANAGEMENT
+UPPERCASE_HEADING_PATTERN = re.compile(
+    r"^[A-Z][A-Z0-9 ,&()/'\-–:]{2,79}$"
+)
+
+
+def is_heading(line: str) -> bool:
+    """Check whether a line is likely to be a document heading."""
+
+    line = line.strip()
+
+    if not line or len(line) > 100:
+        return False
+
+    if NUMBERED_HEADING_PATTERN.match(line):
+        return True
+
+    if EXPLICIT_HEADING_PATTERN.match(line):
+        return True
+
+    if UPPERCASE_HEADING_PATTERN.match(line):
+        return True
+
+    return False
 
 
 def detect_sections(pages: list[dict]) -> list[dict]:
     """
-    Combine pages and detect numbered sections.
+    Detect sections using multiple heading formats.
     Preserve the page number associated with each line.
     """
 
     sections = []
 
-    current_heading = "Introduction"
+    current_heading = "Document Content"
     current_lines = []
 
     def save_section():
@@ -37,7 +80,7 @@ def detect_sections(pages: list[dict]) -> list[dict]:
             if not line:
                 continue
 
-            if HEADING_PATTERN.match(line):
+            if is_heading(line):
 
                 save_section()
 

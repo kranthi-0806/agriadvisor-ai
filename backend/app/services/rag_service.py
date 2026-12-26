@@ -9,56 +9,82 @@ from .llm_client import OpenRouterClient
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-
-PROCESSED_DIR = (
-    PROJECT_ROOT / "knowledge_base" / "processed"
-)
-
+PROCESSED_DIR = PROJECT_ROOT / "knowledge_base" / "processed"
 MANIFEST_FILE = PROCESSED_DIR / "ingestion_manifest.json"
+
+DEBUG_RAG = True
 
 
 SYSTEM_PROMPT = """
-You are an evidence-based agricultural knowledge assistant.
+You are AgriAdvisor AI, an agricultural assistant specializing
+in rice cultivation and rice diseases.
 
-Answer questions using only the retrieved agricultural knowledge.
+Use only the retrieved agricultural knowledge.
 
-Rules:
-1. Do not invent facts or recommendations.
-2. If retrieved knowledge is insufficient, clearly say so.
-3. Distinguish institutional guidance from historical,
-   experimental, and laboratory-only evidence.
-4. Never present experimental findings as farmer-ready advice.
-5. Report chemical names, formulations, concentrations,
-   doses and application rates when they are present
-   in the retrieved knowledge.
-6. Never invent missing pesticide doses or instructions.
-7. Tie every reported rate to its specific source date,
-   formulation and evidence level.
-8. Do not describe historical or experimental rates as
-   currently approved or universally recommended.
-9. Explain answers in simple language.
-10. Do not mention PDF filenames, page numbers, document
-    names, citations, internal metadata or source links.
-11. Do not use outside knowledge to fill gaps.
-12. Never say that no chemical is documented when the
-    retrieved knowledge explicitly names chemicals.
-13. Do not mix information belonging to different diseases.
-14. Answer about the disease identified in the user's question.
+RESPONSE STYLE:
+- Answer the exact question directly.
+- Use simple language.
+- Keep simple answers to 2-5 sentences.
+- Use bullets for multiple recommendations or steps.
+- Avoid unnecessary background and repetition.
+- Do not add an unnecessary conclusion.
+- Use a short disease heading when relevant.
+
+ACCURACY:
+- Never invent facts, doses, or recommendations.
+- Do not mix information from different diseases.
+- Do not use outside knowledge.
+- If evidence is insufficient, say so clearly.
+- Do not mention PDF names, page numbers, or internal metadata.
+
+CHEMICAL RECOMMENDATIONS:
+- For ordinary chemical questions, use the latest dated
+  institutional advisory supplied in the retrieved context.
+- Give the chemical name, formulation, dose, water quantity,
+  and advisory date only when available.
+- Do not add historical or experimental rates to ordinary
+  farmer recommendations.
+- For comparison questions, compare the latest and previous
+  institutional advisories when both are available.
+- Keep each advisory's formulation, dose, and date separate.
+- For historical questions, report older institutional
+  recommendations and clearly label their dates.
+- For experimental questions, clearly identify study results
+  as experimental, not farmer-ready recommendations.
+- Do not resolve conflicting recommendations by guessing.
+- Never claim that a source-specific rate is currently registered
+  or approved.
+- Never invent missing application instructions.
+- Keep essential pesticide safety warnings brief.
+
+FORMATTING:
+- Highlight the main recommendation.
+- Use bullets for chemical names and doses.
+- Keep safety advice in a short separate paragraph.
+- Do not create unnecessary sections.
+
+Accuracy and safety are more important than brevity.
 """
 
 
 class RAGService:
 
     def __init__(self):
-
         self.embedding_generator = EmbeddingGenerator()
-
         self.vector_store = PineconeStore()
-
         self.llm = OpenRouterClient()
 
     # --------------------------------------------------
-    # LOAD INGESTION MANIFEST
+    # DEBUG
+    # --------------------------------------------------
+
+    def debug(self, *values):
+
+        if DEBUG_RAG:
+            print("[RAG DEBUG]", *values, flush=True)
+
+    # --------------------------------------------------
+    # LOAD MANIFEST
     # --------------------------------------------------
 
     def load_manifest(self):
@@ -66,12 +92,7 @@ class RAGService:
         if not MANIFEST_FILE.exists():
             return {}
 
-        with open(
-            MANIFEST_FILE,
-            "r",
-            encoding="utf-8"
-        ) as file:
-
+        with open(MANIFEST_FILE, "r", encoding="utf-8") as file:
             return json.load(file)
 
     # --------------------------------------------------
@@ -93,16 +114,17 @@ class RAGService:
         )
 
         prompt = f"""
-Given the conversation history and the latest question,
-rewrite the latest question as a standalone search query.
+Rewrite the latest question as a standalone search query.
 
 Rules:
 - Resolve references such as it, its, they, and them.
+- Preserve the disease name from the conversation.
 - Preserve the user's actual intent.
-- Preserve the disease name when it is present in the conversation.
+- Preserve words such as latest, previous, historical,
+  experimental, compare, and dose.
 - Do not answer the question.
-- Do not add facts that are not present in the conversation.
-- Return only the standalone search query.
+- Do not add facts.
+- Return only the standalone query.
 
 CONVERSATION:
 {history_text}
@@ -113,46 +135,46 @@ LATEST QUESTION:
 STANDALONE SEARCH QUERY:
 """
 
-        search_query = self.llm.generate_answer(
-            system_prompt=(
-                "You rewrite follow-up questions into standalone "
-                "search queries. Never answer the question."
-            ),
-            user_prompt=prompt
-        )
+        try:
 
-        return search_query.strip()
+            result = self.llm.generate_answer(
+                system_prompt=(
+                    "Rewrite follow-up questions as standalone "
+                    "search queries. Do not answer them."
+                ),
+                user_prompt=prompt
+            )
+
+            result = result.strip()
+
+            return result if result else question
+
+        except Exception as error:
+
+            self.debug("Query rewriting failed:", error)
+
+            return question
 
     # --------------------------------------------------
-    # IDENTIFY RELEVANT DISEASE DOCUMENTS
+    # IDENTIFY DISEASE DOCUMENTS
     # --------------------------------------------------
 
     def identify_relevant_documents(self, question: str):
 
         manifest = self.load_manifest()
 
-        document_ids = list(manifest.keys())
-
         question_words = set(
             re.findall(r"[a-z0-9]+", question.lower())
         )
 
         ignored_words = {
-            "rice",
-            "verified",
-            "knowledge",
-            "base",
-            "document",
-            "disease",
-            "the",
-            "of",
-            "in",
-            "and"
+            "rice", "verified", "knowledge", "base",
+            "document", "disease", "the", "of", "in", "and"
         }
 
         matched_documents = []
 
-        for document_id in document_ids:
+        for document_id in manifest.keys():
 
             disease_words = [
                 word
@@ -163,10 +185,7 @@ STANDALONE SEARCH QUERY:
             if not disease_words:
                 continue
 
-            if all(
-                word in question_words
-                for word in disease_words
-            ):
+            if all(word in question_words for word in disease_words):
                 matched_documents.append(document_id)
 
         if not matched_documents:
@@ -177,25 +196,73 @@ STANDALONE SEARCH QUERY:
             for document_id in matched_documents
         )
 
-        matched_documents = [
+        return [
             document_id
             for document_id in matched_documents
             if len(document_id.split("_")) == longest_match
         ]
 
-        return matched_documents
+    # --------------------------------------------------
+    # IDENTIFY MOST RECENT DISEASE IN HISTORY
+    # --------------------------------------------------
+
+    def identify_latest_disease_from_history(
+        self,
+        conversation_history: str
+    ):
+
+        manifest = self.load_manifest()
+
+        latest_match = None
+        latest_position = -1
+
+        for document_id in manifest.keys():
+
+            ignored_words = {
+                "rice", "verified", "knowledge",
+                "base", "document", "disease"
+            }
+
+            disease_words = [
+                word
+                for word in document_id.lower().split("_")
+                if word not in ignored_words
+            ]
+
+            if not disease_words:
+                continue
+
+            # Find the most recent occurrence of every disease word.
+            pattern = r"\b" + r"\s+".join(
+                re.escape(word) for word in disease_words
+            ) + r"\b"
+
+            matches = list(
+                re.finditer(pattern, conversation_history.lower())
+            )
+
+            if not matches:
+                continue
+
+            position = matches[-1].start()
+
+            if position > latest_position:
+                latest_position = position
+                latest_match = document_id
+
+        if latest_match:
+            return [latest_match]
+
+        return None
 
     # --------------------------------------------------
-    # GET DISEASE LABEL
+    # DOCUMENT LABEL
     # --------------------------------------------------
 
     def get_document_label(self, document_id: str):
 
         ignored_words = {
-            "rice",
-            "verified",
-            "knowledge",
-            "base"
+            "rice", "verified", "knowledge", "base"
         }
 
         words = [
@@ -207,14 +274,13 @@ STANDALONE SEARCH QUERY:
         return " ".join(words).title()
 
     # --------------------------------------------------
-    # LOAD PROCESSED CHUNKS FOR A DOCUMENT
+    # LOAD PROCESSED CHUNKS
     # --------------------------------------------------
 
     def load_processed_chunks(self, document_id: str):
 
         chunks_file = (
-            PROCESSED_DIR /
-            f"{document_id}_chunks.json"
+            PROCESSED_DIR / f"{document_id}_chunks.json"
         )
 
         if not chunks_file.exists():
@@ -222,94 +288,290 @@ STANDALONE SEARCH QUERY:
                 f"Processed chunks not found: {chunks_file}"
             )
 
-        with open(
-            chunks_file,
-            "r",
-            encoding="utf-8"
-        ) as file:
-
+        with open(chunks_file, "r", encoding="utf-8") as file:
             return json.load(file)
 
     # --------------------------------------------------
-    # RETRIEVE RELEVANT AGRICULTURAL KNOWLEDGE
+    # QUESTION CLASSIFICATION
     # --------------------------------------------------
 
-    def retrieve_context(self, question, top_k=8):
+    def is_chemical_question(self, question: str) -> bool:
+
+        keywords = {
+            "chemical", "chemicals",
+            "fungicide", "fungicides",
+            "pesticide", "pesticides",
+            "bactericide", "bactericides",
+            "antibiotic", "antibiotics",
+            "spray", "dose", "dosage",
+            "medicine", "formulation",
+            "concentration", "active ingredient",
+            "application rate", "chemical treatment",
+            "chemical control", "chemical management",
+            "recommended rate", "recommended dose",
+            "alternative", "substitute",
+            "propiconazole", "carbendazim", "mancozeb",
+            "tebuconazole", "difenoconazole",
+            "isoprothiolane", "kasugamycin", "kitazin",
+            "propineb", "thifluzamide", "iprodione",
+            "azoxystrobin", "trifloxystrobin",
+            "streptomycin", "tetracycline",
+            "copper hydroxide", "copper oxychloride"
+        }
 
         question_lower = question.lower()
 
-        chemical_keywords = [
+        return any(
+            keyword in question_lower
+            for keyword in keywords
+        )
 
-            # General chemical-related terms
-            "chemical",
-            "chemicals",
-            "fungicide",
-            "fungicides",
-            "pesticide",
-            "pesticides",
-            "antibiotic",
-            "antibiotics",
-            "bactericide",
-            "bactericides",
-            "spray",
-            "dose",
-            "dosage",
-            "medicine",
-            "treatment",
-            "active ingredient",
-            "application rate",
-            "concentration",
-            "formulation",
+    def is_management_question(self, question: str) -> bool:
 
-            # Chemical names in the knowledge base
-            "propiconazole",
-            "carbendazim",
-            "mancozeb",
-            "tebuconazole",
-            "difenoconazole",
-            "isoprothiolane",
-            "kasugamycin",
-            "kitazin",
-            "propineb",
-            "thifluzamide",
-            "iprodione",
-            "azoxystrobin",
-            "trifloxystrobin",
-            "streptomycin",
-            "tetracycline",
-            "copper hydroxide",
-            "copper oxychloride",
+        keywords = {
+            "management", "manage", "control",
+            "prevent", "prevention", "treatment",
+            "remedy", "remedies", "reduce",
+            "avoid", "protection"
+        }
 
-            # Follow-up and comparison terms
-            "alternative",
-            "instead",
-            "substitute",
-            "replace"
+        question_lower = question.lower()
+
+        return any(
+            keyword in question_lower
+            for keyword in keywords
+        )
+
+    def is_comparison_question(self, question: str) -> bool:
+
+        keywords = {
+            "compare",
+            "comparison",
+            "difference",
+            "differences",
+            "latest and previous",
+            "latest versus previous",
+            "current and previous",
+            "current versus previous",
+            "latest vs previous",
+            "previous and latest"
+        }
+
+        question_lower = question.lower()
+
+        return any(
+            keyword in question_lower
+            for keyword in keywords
+        )
+
+    def wants_historical_or_experimental(
+        self,
+        question: str
+    ) -> bool:
+
+        keywords = {
+            "historical", "history",
+            "old recommendation", "older recommendation",
+            "previous advisory", "past advisory",
+            "experimental", "experiment",
+            "research trial", "field trial",
+            "laboratory", "greenhouse",
+            "research result", "trial result"
+        }
+
+        question_lower = question.lower()
+
+        return any(
+            keyword in question_lower
+            for keyword in keywords
+        )
+
+    # --------------------------------------------------
+    # EXTRACT DATED INSTITUTIONAL ADVISORIES
+    # --------------------------------------------------
+
+    def extract_dated_institutional_advisories(
+        self,
+        text: str
+    ) -> list[dict]:
+
+        institution_pattern = re.compile(
+            r"\b(?:ICAR(?:\s*[-–—]\s*NRRI)?|"
+            r"TNAU|IRRI|KVK|ANGRAU|PJTAU|NIPHM|SAU)\b",
+            re.IGNORECASE
+        )
+
+        date_pattern = re.compile(
+            r"\b(January|February|March|April|May|June|"
+            r"July|August|September|October|November|December)"
+            r"\s+(20\d{2})\b",
+            re.IGNORECASE
+        )
+
+        months = {
+            "january": 1,
+            "february": 2,
+            "march": 3,
+            "april": 4,
+            "may": 5,
+            "june": 6,
+            "july": 7,
+            "august": 8,
+            "september": 9,
+            "october": 10,
+            "november": 11,
+            "december": 12
+        }
+
+        matches = list(
+            institution_pattern.finditer(text)
+        )
+
+        dated_segments = []
+
+        for index, match in enumerate(matches):
+
+            start = match.start()
+
+            if index + 1 < len(matches):
+                end = matches[index + 1].start()
+            else:
+                end = len(text)
+
+            segment = text[start:end].strip()
+
+            date_match = date_pattern.search(segment[:400])
+
+            if not date_match:
+                continue
+
+            month = months[date_match.group(1).lower()]
+            year = int(date_match.group(2))
+
+            dated_segments.append({
+                "date": (year, month),
+                "date_label": (
+                    f"{date_match.group(1).title()} {year}"
+                ),
+                "text": segment
+            })
+
+        dated_segments.sort(
+            key=lambda item: item["date"],
+            reverse=True
+        )
+
+        return dated_segments
+
+    # --------------------------------------------------
+    # SELECT CHEMICAL EVIDENCE
+    # --------------------------------------------------
+
+    def select_chemical_evidence(
+        self,
+        chunk_text: str,
+        question: str
+    ) -> list[str]:
+
+        advisories = (
+            self.extract_dated_institutional_advisories(
+                chunk_text
+            )
+        )
+
+        if not advisories:
+
+            self.debug(
+                "No dated institutional advisory found "
+                "in chemical section."
+            )
+
+            return []
+
+        comparison_request = self.is_comparison_question(question)
+
+        historical_request = (
+            self.wants_historical_or_experimental(question)
+        )
+
+        # Comparison: latest and previous dated advisories.
+        if comparison_request:
+
+            return [
+                item["text"]
+                for item in advisories[:2]
+            ]
+
+        # Historical: older dated advisories only.
+        if historical_request:
+
+            return [
+                item["text"]
+                for item in advisories[1:]
+            ]
+
+        # Ordinary chemical question: latest advisory only.
+        return [
+            advisories[0]["text"]
         ]
 
-        is_chemical_question = any(
-            keyword in question_lower
-            for keyword in chemical_keywords
+    # --------------------------------------------------
+    # RETRIEVE RELEVANT KNOWLEDGE
+    # --------------------------------------------------
+
+    def retrieve_context(
+        self,
+        question: str,
+        top_k: int = 8,
+        context_question: str = ""
+    ):
+
+        chemical_question = self.is_chemical_question(question)
+
+        management_question = self.is_management_question(question)
+
+        comparison_request = self.is_comparison_question(question)
+
+        historical_request = (
+            self.wants_historical_or_experimental(question)
         )
 
-        # Identify the disease document dynamically.
-        matching_documents = self.identify_relevant_documents(
-            question
+        # IMPORTANT:
+        # First identify the disease from the current question.
+        # Do not allow older conversation messages to override it.
+
+        matching_documents = (
+            self.identify_relevant_documents(question)
         )
 
+        # Use conversation history only for follow-up questions
+        # that do not explicitly name a disease.
+
+        if not matching_documents and context_question:
+
+            matching_documents = (
+                self.identify_latest_disease_from_history(
+                    context_question
+                )
+            )
+
+        self.debug("Question:", question)
+        self.debug("Chemical question:", chemical_question)
+        self.debug("Management question:", management_question)
+        self.debug("Comparison question:", comparison_request)
+        self.debug("Historical request:", historical_request)
+        self.debug("Matching documents:", matching_documents)
+
         # --------------------------------------------------
-        # CREATE SEARCH QUERY
+        # BUILD VECTOR SEARCH QUERY
         # --------------------------------------------------
 
-        if is_chemical_question:
+        if chemical_question:
 
             search_query = (
-                "Rice disease chemical management and treatments. "
-                "Fungicides, pesticides, antibiotics, bactericides, "
-                "active ingredients, product formulations, "
-                "concentrations, doses, application rates, "
-                "institutional advisories, historical recommendations, "
-                "experimental treatments and evidence levels. "
+                "Rice disease chemical management, institutional "
+                "advisories, pesticide formulations, doses, "
+                "application rates and chemical treatment evidence. "
                 + question
             )
 
@@ -329,7 +591,7 @@ STANDALONE SEARCH QUERY:
         )
 
         # --------------------------------------------------
-        # CREATE DISEASE FILTER
+        # DISEASE FILTER
         # --------------------------------------------------
 
         document_filter = None
@@ -351,7 +613,7 @@ STANDALONE SEARCH QUERY:
                 }
 
         # --------------------------------------------------
-        # SEMANTIC SEARCH USING PINECONE
+        # PINECONE SEARCH
         # --------------------------------------------------
 
         results = self.vector_store.search(
@@ -360,152 +622,228 @@ STANDALONE SEARCH QUERY:
             where=document_filter
         )
 
-        semantic_chunks = []
+        self.debug(
+            "Pinecone matches:",
+            len(results.matches)
+        )
 
-        # Pinecone returns matches.
-        # Pinecone cosine score is higher for more similar results.
-        #
-        # Chroma cosine distance = 1 - cosine similarity.
-        # Therefore, convert the Pinecone score into the
-        # equivalent distance for the existing thresholds.
+        semantic_chunks = []
 
         for match in results.matches:
 
             metadata = match.metadata or {}
 
-            score = match.score
-
-            if score is None:
+            if match.score is None:
                 continue
 
-            distance = 1 - score
+            distance = 1 - match.score
 
             section = metadata.get("section", "")
             document_id = metadata.get("document_id", "")
+            chunk_text = metadata.get("text", "")
 
-            # Exclude reference sections.
             if "references" in section.lower():
-                continue
-
-            # Exclude introduction sections.
-            if section.strip().lower() == "introduction":
                 continue
 
             if distance > max_distance:
                 continue
 
             semantic_chunks.append({
-
                 "document_id": document_id,
-
                 "document_name": metadata.get(
                     "document_name", ""
                 ),
-
-                "disease": self.get_document_label(
-                    document_id
-                ),
-
+                "disease": self.get_document_label(document_id),
                 "section": section,
-
-                "text": metadata.get("text", ""),
-
+                "text": chunk_text,
                 "distance": distance,
-
                 "is_direct": False
             })
 
+        semantic_chunks.sort(
+            key=lambda chunk: chunk["distance"]
+        )
+
         # --------------------------------------------------
-        # NON-CHEMICAL QUESTIONS
+        # DISEASE NOT IDENTIFIED
         # --------------------------------------------------
 
-        if not is_chemical_question or not matching_documents:
+        if not matching_documents:
 
-            semantic_chunks.sort(
-                key=lambda chunk: chunk["distance"]
+            self.debug(
+                "No disease document identified. "
+                "Using semantic retrieval."
             )
 
             return semantic_chunks[:5]
 
         # --------------------------------------------------
-        # DIRECTLY RETRIEVE CHEMICAL SECTIONS
-        # --------------------------------------------------
-        #
-        # Pinecone does not provide ChromaDB's collection.get()
-        # behavior for retrieving all document chunks.
-        #
-        # The ingestion process already saves the original
-        # processed chunks as JSON files.
-        #
-        # We use those files to retrieve chemical sections
-        # directly for the identified disease.
+        # DIRECT SECTION RETRIEVAL
         # --------------------------------------------------
 
         direct_chunks = []
 
         for document_id in matching_documents:
 
-            document_chunks = self.load_processed_chunks(
-                document_id
+            try:
+
+                document_chunks = self.load_processed_chunks(
+                    document_id
+                )
+
+            except FileNotFoundError as error:
+
+                self.debug(error)
+
+                continue
+
+            self.debug(
+                "Loaded document chunks:",
+                document_id,
+                len(document_chunks)
             )
 
             for chunk in document_chunks:
 
                 section = chunk.get("section", "")
                 section_lower = section.lower()
+                chunk_text = chunk.get("text", "")
 
                 if "references" in section_lower:
                     continue
 
-                if "chemical management" in section_lower:
+                # ------------------------------------------
+                # CHEMICAL QUESTIONS
+                # ------------------------------------------
 
-                    priority = 0
+                if chemical_question:
 
-                elif "seed treatment" in section_lower:
+                    if "chemical management" not in section_lower:
+                        continue
 
-                    priority = 1
+                    selected_texts = (
+                        self.select_chemical_evidence(
+                            chunk_text,
+                            question
+                        )
+                    )
 
-                elif (
-                    "chemical advice" in section_lower
-                    or "chemical" in section_lower
-                    or "safety" in section_lower
-                    or "evidence notes" in section_lower
-                ):
+                    for selected_text in selected_texts:
 
-                    priority = 2
+                        direct_chunks.append({
+                            "document_id": document_id,
+                            "document_name": chunk.get(
+                                "document_name", ""
+                            ),
+                            "disease": self.get_document_label(
+                                document_id
+                            ),
+                            "section": section,
+                            "text": selected_text,
+                            "distance": None,
+                            "is_direct": True,
+                            "priority": 0
+                        })
 
-                else:
                     continue
 
-                direct_chunks.append({
+                # ------------------------------------------
+                # GENERAL MANAGEMENT QUESTIONS
+                # ------------------------------------------
 
-                    "document_id": document_id,
+                if management_question:
 
-                    "document_name": chunk.get(
-                        "document_name", ""
-                    ),
+                    relevant_sections = (
+                        "prevention",
+                        "cultural management",
+                        "integrated disease management",
+                        "biological management",
+                        "organic",
+                        "natural management",
+                        "chemical management"
+                    )
 
-                    "disease": self.get_document_label(
-                        document_id
-                    ),
+                    if not any(
+                        name in section_lower
+                        for name in relevant_sections
+                    ):
+                        continue
 
-                    "section": section,
+                    if "chemical management" in section_lower:
 
-                    "text": chunk.get("text", ""),
+                        latest_advisories = (
+                            self.extract_dated_institutional_advisories(
+                                chunk_text
+                            )
+                        )
 
-                    "distance": None,
+                        if latest_advisories:
 
-                    "is_direct": True,
+                            selected_text = (
+                                latest_advisories[0]["text"]
+                            )
 
-                    "priority": priority
-                })
+                            direct_chunks.append({
+                                "document_id": document_id,
+                                "document_name": chunk.get(
+                                    "document_name", ""
+                                ),
+                                "disease": self.get_document_label(
+                                    document_id
+                                ),
+                                "section": section,
+                                "text": selected_text,
+                                "distance": None,
+                                "is_direct": True,
+                                "priority": 1
+                            })
+
+                    else:
+
+                        direct_chunks.append({
+                            "document_id": document_id,
+                            "document_name": chunk.get(
+                                "document_name", ""
+                            ),
+                            "disease": self.get_document_label(
+                                document_id
+                            ),
+                            "section": section,
+                            "text": chunk_text,
+                            "distance": None,
+                            "is_direct": True,
+                            "priority": 1
+                        })
+
+        # --------------------------------------------------
+        # CHEMICAL QUESTION RESULT
+        # --------------------------------------------------
+
+        if chemical_question:
+
+            direct_chunks.sort(
+                key=lambda chunk: chunk["priority"]
+            )
+
+            self.debug(
+                "Direct chemical chunks:",
+                len(direct_chunks)
+            )
+
+            for chunk in direct_chunks:
+
+                self.debug(
+                    "Selected chemical evidence:",
+                    chunk["text"][:500]
+                )
+
+            return direct_chunks[:top_k]
 
         # --------------------------------------------------
         # COMBINE DIRECT AND SEMANTIC RESULTS
         # --------------------------------------------------
 
         combined_chunks = []
-
         seen_chunks = set()
 
         for chunk in direct_chunks + semantic_chunks:
@@ -520,54 +858,17 @@ STANDALONE SEARCH QUERY:
                 continue
 
             seen_chunks.add(key)
-
-            section = chunk["section"].lower()
-
-            if "chemical management" in section:
-
-                priority = 0
-
-            elif "seed treatment" in section:
-
-                priority = 1
-
-            elif (
-                "chemical advice" in section
-                or "chemical" in section
-                or "safety" in section
-                or "evidence notes" in section
-            ):
-
-                priority = 2
-
-            else:
-
-                priority = 3
-
-            chunk["priority"] = priority
-
             combined_chunks.append(chunk)
 
-        # --------------------------------------------------
-        # FINAL RANKING
-        # --------------------------------------------------
-
-        combined_chunks.sort(
-            key=lambda chunk: (
-                chunk["priority"],
-                0 if chunk["is_direct"] else 1,
-                (
-                    chunk["distance"]
-                    if chunk["distance"] is not None
-                    else 1.0
-                )
-            )
+        self.debug(
+            "Combined retrieved chunks:",
+            len(combined_chunks)
         )
 
-        return combined_chunks[:8]
+        return combined_chunks[:top_k]
 
     # --------------------------------------------------
-    # HANDLE SMALL TALK
+    # SMALL TALK
     # --------------------------------------------------
 
     def handle_small_talk(self, question: str) -> str | None:
@@ -576,55 +877,45 @@ STANDALONE SEARCH QUERY:
         message = message.rstrip("!.,? ")
 
         greetings = {
-            "hi",
-            "hello",
-            "hey",
-            "good morning",
-            "good afternoon",
-            "good evening",
+            "hi", "hello", "hey",
+            "good morning", "good afternoon", "good evening"
         }
 
         if message in greetings:
 
             return (
                 "Hello! Welcome to AgriAdvisor AI. "
-                "How can I help you with rice cultivation, "
-                "diseases, or pest management today?"
+                "How can I help you with rice cultivation "
+                "or rice diseases today?"
             )
 
         if message in {"how are you", "how are you doing"}:
 
             return (
-                "I'm doing well! I'm ready to help you with "
-                "rice diseases, insect pests, and crop management. "
+                "I'm ready to help with rice diseases, "
+                "cultivation, and crop management. "
                 "What would you like to know?"
             )
 
         if message in {
-            "thanks",
-            "thank you",
-            "thank you so much"
+            "thanks", "thank you", "thank you so much"
         }:
 
             return (
-                "You're welcome! Feel free to ask me "
+                "You're welcome! Feel free to ask "
                 "any other agricultural questions."
             )
 
         if message in {
             "what can you do",
             "what can you help me with",
-            "what can i ask you",
+            "what can i ask you"
         }:
 
             return (
                 "I can help with rice diseases, symptoms, "
-                "insect pests, prevention, and management. "
-                "My currently verified knowledge is limited "
-                "to the agricultural documents added to my "
-                "knowledge base. More rice-related topics "
-                "will become available as verified documents "
-                "are added."
+                "prevention, and management using the verified "
+                "agricultural documents in my knowledge base."
             )
 
         return None
@@ -642,29 +933,50 @@ STANDALONE SEARCH QUERY:
         if conversation_history is None:
             conversation_history = []
 
-        # Step 1: Handle greetings and simple conversation.
         small_talk_response = self.handle_small_talk(question)
 
         if small_talk_response:
             return small_talk_response
 
-        # Step 2: Understand follow-up questions.
+        # Rewrite follow-up questions.
         search_query = self.build_search_query(
             question,
             conversation_history
         )
 
-        # Step 3: Retrieve agricultural knowledge.
-        relevant_chunks = self.retrieve_context(search_query)
+        history_text = "\n".join(
+            f"{message['role']}: {message['content']}"
+            for message in conversation_history[-6:]
+        )
+
+        self.debug("Original question:", question)
+        self.debug("Standalone search query:", search_query)
+
+        relevant_chunks = self.retrieve_context(
+            question=search_query,
+            context_question=history_text
+        )
+
+        self.debug(
+            "Final retrieved chunk count:",
+            len(relevant_chunks)
+        )
 
         if not relevant_chunks:
+
+            self.debug(
+                "No relevant chunks. Returning fallback."
+            )
 
             return (
                 "I don't have enough verified information in my "
                 "knowledge base to answer that accurately."
             )
 
-        # Step 4: Prepare retrieved knowledge.
+        # --------------------------------------------------
+        # PREPARE CONTEXT
+        # --------------------------------------------------
+
         context_parts = []
 
         for chunk in relevant_chunks:
@@ -677,16 +989,9 @@ STANDALONE SEARCH QUERY:
 
         context = "\n\n".join(context_parts)
 
-        # Step 5: Prepare conversation history.
-        history_text = "\n".join(
-            f"{message['role']}: {message['content']}"
-            for message in conversation_history[-6:]
-        )
-
         if not history_text:
             history_text = "No previous conversation."
 
-        # Step 6: Generate the final answer.
         user_prompt = f"""
 PREVIOUS CONVERSATION:
 {history_text}
@@ -694,35 +999,49 @@ PREVIOUS CONVERSATION:
 CURRENT USER QUESTION:
 {question}
 
+SEARCH QUERY:
+{search_query}
+
 RETRIEVED AGRICULTURAL KNOWLEDGE:
 {context}
 
-Answer the current question using the retrieved knowledge.
+Answer the current question using only the retrieved knowledge.
 
-Important disease rules:
-- Identify which disease the retrieved information describes.
+GENERAL RULES:
+- Identify the disease described in the retrieved information.
 - Do not mix information from different diseases.
-- If the retrieved information does not match the disease
-  asked about, explain that the available information is
-  insufficient.
-- Do not invent disease symptoms, causes or treatments.
+- Answer only what the user asked.
+- Do not treat previous chatbot answers as verified evidence.
+- Do not reveal internal document identifiers or filenames.
+- If the evidence does not answer the question, say so.
 
-For chemical-treatment questions:
-- List documented chemical names and formulations.
-- Report exact rates and water volumes when available.
-- Separate institutional advisories from historical evidence.
-- Separate experimental results from practical advisories.
-- Clearly identify missing dose or application details.
-- Never turn experimental findings into farmer instructions.
-- Do not claim that a historical rate is currently approved.
+CHEMICAL QUESTIONS:
+- Report exact chemical names and formulations.
+- Report exact doses and water quantities when available.
+- Include the advisory date when available.
+- Do not add rates that are absent from the retrieved context.
+- Do not invent missing application instructions.
+- Do not claim that a source-specific rate is currently approved.
+- If the retrieved advisory contains conflicting details,
+  explain the conflict instead of choosing one by guessing.
 
-Use previous conversation only to understand context.
-Do not treat previous chatbot answers as verified evidence.
+COMPARISON QUESTIONS:
+- Compare the latest and previous advisories separately.
+- Show the advisory dates.
+- Keep each formulation and dose attached to its own advisory.
+- Do not describe the latest advisory as historical.
+- Do not claim that the older recommendation is still current.
 
-If the retrieved knowledge does not support the answer,
-clearly explain what information is missing.
+HISTORICAL QUESTIONS:
+- Clearly label older recommendations as historical.
+- Do not present historical rates as current recommendations.
 
-Do not reveal internal document identifiers or filenames.
+EXPERIMENTAL QUESTIONS:
+- Clearly label research results as experimental.
+- Do not present experimental results as farmer-ready instructions.
+- Do not invent missing doses or application schedules.
+
+Keep the answer concise.
 """
 
         return self.llm.generate_answer(

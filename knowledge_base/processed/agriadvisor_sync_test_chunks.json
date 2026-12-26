@@ -1,0 +1,13 @@
+[
+    {
+        "section": "Introduction",
+        "text": "AgriAdvisor AI – Synchronization Test Document IMPORTANT: This is version 2 of a synthetic test document created only to test PDF ingestion and synchronization. It is not an agricultural advisory. Section 1: Test Identification Document name: Sync Test PDF. Document purpose: verify that the ingestion script can extract text, detect a section, create chunks, generate embeddings, and upload vectors to the test knowledge index. Version: 2. Section 2: Sample Test Content This paragraph contains sample text about rice cultivation for software testing only. A rice plant grows through several stages, including germination, seedling growth, tillering, panicle initiation, flowering, and grain filling. These words are included to provide enough text for the document processing pipeline. This sentence is new in version 2 and should cause the file hash to change. Section 3: Synchronization Check Expected processing steps: extract PDF text, clean the text, identify headings, split the content into chunks, generate vector embeddings, upload the vectors, save the processed chunks JSON file, and update the ingestion manifest. Section 4: Version 2 Change This is version 2 of the AgriAdvisor synchronization test document. It is intentionally different from version 1 so the synchronization script detects a modified PDF and uploads a new vector version. Testing Notice Do not use this document to make crop management, pesticide, fertilizer, or disease treatment decisions. It contains no verified agricultural recommendations.",
+        "page_numbers": [
+            1
+        ],
+        "word_count": 225,
+        "chunk_id": 1,
+        "document_id": "agriadvisor_sync_test",
+        "document_name": "agriadvisor_sync_test.pdf"
+    }
+]
